@@ -5,10 +5,10 @@ import { useState, type CSSProperties } from "react";
 import { JsEngineersLogo, JsMarkWatermark } from "./JsEngineersLogo";
 
 const SLIDES = [
-  "Executive suite with sophisticated interiors, combining comfort, privacy, and design excellence.",
-  "Architectural precision meets tailored workplace amenities for focused executive teams.",
-  "Private conference suites engineered with acoustic clarity and warm natural daylight.",
-  "Bespoke finishes and flexible layouts built to scale alongside modern enterprises.",
+  "Complete residential and corporate MEP maintenance backed by JS Engineers' 25+ years in Pakistan.",
+  "Precision HVAC chillers, VRF, AHU, and ducting engineered for silent efficiency and comfort.",
+  "NFPA-compliant firefighting, smoke detection, and plumbing upgrades across Karachi & Islamabad.",
+  "Scheduled preventive maintenance contracts keeping homes, offices, and flagship outlets online 24/7.",
 ] as const;
 
 export default function OfficeShowcaseSection() {
@@ -29,27 +29,27 @@ export default function OfficeShowcaseSection() {
         {/* Top Row: Display Heading + Supporting Copy */}
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-start">
           <h2 className="text-[32px] leading-[1.06] sm:text-[calc(35.5*var(--u))] sm:leading-[calc(36*var(--u))] font-light tracking-[-0.018em] text-[#231f20] sm:max-w-[calc(365*var(--u))]">
-            Premium office
+            Engineered home &amp;
             <br />
-            spaces designed for
+            office care built for
             <br />
-            modern businesses.
+            modern spaces.
           </h2>
 
           <p className="text-[13px] leading-[1.35] sm:mt-[calc(28*var(--u))] sm:mr-[calc(7*var(--u))] sm:w-[calc(185*var(--u))] sm:text-[calc(10.5*var(--u))] sm:leading-[calc(13.8*var(--u))] font-light tracking-[-0.01em] text-[#231f20]/85">
-            Transforming workspaces into sophisticated environments that inspire
-            productivity, creativity, and prestige.
+            JS Engineers keeps homes, corporate towers, and retail spaces running
+            safely, efficiently, and comfortably year-round.
           </p>
         </div>
 
         {/* Bottom Row: 4 Staggered Bottom-Aligned Showcase Cards */}
         <div className="mt-10 sm:mt-[calc(41*var(--u))] grid grid-cols-1 gap-4 sm:grid-cols-4 sm:items-end sm:gap-[calc(8*var(--u))]">
-          {/* Card 1: Skyline Tower Office */}
+          {/* Card 1: Corporate MEP Care */}
           <article className="flex flex-col rounded-xl sm:rounded-[calc(10*var(--u))] bg-[#231f20] p-2 sm:p-[calc(6*var(--u))] h-[360px] sm:h-[calc(276*var(--u))] transition-transform duration-300 hover:-translate-y-1">
             <h3 className="px-2 pt-2 pb-3 sm:px-[calc(6*var(--u))] sm:pt-[calc(6*var(--u))] sm:pb-[calc(11*var(--u))] text-lg sm:text-[calc(13*var(--u))] sm:leading-[calc(15*var(--u))] font-light tracking-[-0.01em] text-white">
-              Skyline
+              HVAC &amp;
               <br />
-              Tower Office
+              Chiller Care
             </h3>
             <div className="relative flex-1 w-full overflow-hidden rounded-lg sm:rounded-[calc(7*var(--u))]">
               <Image
@@ -131,16 +131,15 @@ export default function OfficeShowcaseSection() {
             <div className="absolute bottom-2 left-2 sm:bottom-[calc(6*var(--u))] sm:left-[calc(6*var(--u))] z-10 flex flex-col justify-between rounded-lg sm:rounded-[calc(8*var(--u))] bg-white p-3 sm:px-[calc(9*var(--u))] sm:pt-[calc(10*var(--u))] sm:pb-[calc(8*var(--u))] w-[124px] h-[142px] sm:w-[calc(87*var(--u))] sm:h-[calc(106*var(--u))] shadow-sm">
               <div>
                 <p className="text-[10px] sm:text-[calc(7.1*var(--u))] font-normal leading-tight text-[#231f20]/80">
-                  Average Ratting
+                  Client Rating
                 </p>
                 <p className="mt-1 sm:mt-[calc(4*var(--u))] text-3xl sm:text-[calc(23*var(--u))] font-normal leading-none tracking-[-0.02em] text-[#231f20]">
-                  4.8
+                  4.9
                 </p>
               </div>
 
               <a
-                href="#reviews"
-                onClick={(e) => e.preventDefault()}
+                href="#testimonials"
                 className="inline-flex items-center justify-center w-full h-6 sm:h-[calc(17*var(--u))] rounded-full border border-[#087837]/50 text-[10px] sm:text-[calc(6.8*var(--u))] font-medium leading-none text-[#087837] transition-colors duration-200 hover:bg-[#087837] hover:text-white hover:border-[#087837]"
               >
                 See all
@@ -151,12 +150,12 @@ export default function OfficeShowcaseSection() {
           {/* Card 4: About Us */}
           <article className="flex flex-col rounded-xl sm:rounded-[calc(10*var(--u))] bg-[#231f20] p-2 sm:p-[calc(6*var(--u))] h-[390px] sm:h-[calc(299*var(--u))] transition-transform duration-300 hover:-translate-y-1">
             <h3 className="px-2 pt-2.5 pb-3 sm:px-[calc(6*var(--u))] sm:pt-[calc(9*var(--u))] sm:pb-[calc(10*var(--u))] text-lg sm:text-[calc(13*var(--u))] leading-none font-light tracking-[-0.01em] text-white">
-              About Us
+              About JS
             </h3>
             <div className="relative w-full flex-1 overflow-hidden rounded-lg sm:rounded-[calc(7*var(--u))]">
               <Image
                 src="/images/card-about.png"
-                alt="Creative open-plan collaborative office interior"
+                alt="JS Engineers commercial workspace and MEP systems team"
                 fill
                 quality={100}
                 sizes="(max-width: 640px) 100vw, 25vw"
@@ -164,8 +163,8 @@ export default function OfficeShowcaseSection() {
               />
             </div>
             <p className="px-1 pt-3 pb-2 sm:px-[calc(4*var(--u))] sm:pt-[calc(10*var(--u))] sm:pb-[calc(6*var(--u))] text-[11px] sm:text-[calc(7.5*var(--u))] sm:leading-[calc(10*var(--u))] font-light text-white/90">
-              A contemporary corporate office with open-plan layout,
-              collaborative zones, and high-end finishes.
+              Owned by JS Engineers—1,000+ MEP, HVAC, and facility care projects
+              completed across Pakistan since 1999.
             </p>
           </article>
         </div>

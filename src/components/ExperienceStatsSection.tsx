@@ -5,27 +5,27 @@ import { type CSSProperties } from "react";
 
 const STATS = [
   {
-    num: "10",
+    num: "25",
     suffix: "+",
     label: "Years Experience",
     align: "text-left items-start",
   },
   {
-    num: "150",
+    num: "1,000",
     suffix: "+",
     label: "Projects Completed",
     align: "text-center items-center",
   },
   {
-    num: "50",
+    num: "120",
     suffix: "+",
     label: "Corporate Clients",
     align: "text-center items-center",
   },
   {
-    num: "100",
-    suffix: "%",
-    label: "Client Satisfaction",
+    num: "200",
+    suffix: "+",
+    label: "Engineering Staff",
     align: "text-center items-center",
   },
 ] as const;
@@ -38,7 +38,7 @@ export default function ExperienceStatsSection() {
   return (
     <section
       id="experience"
-      aria-label="ARCHI Experience and Metrics"
+      aria-label="JS Engineers Experience and Metrics"
       style={sectionStyle}
       className="relative w-full bg-white text-[#231f20] select-none"
     >
@@ -46,16 +46,16 @@ export default function ExperienceStatsSection() {
         {/* Centered Two-Tone Editorial Statement */}
         <h2 className="mx-auto text-center text-[24px] leading-[1.18] sm:text-[calc(31.5*var(--u))] sm:leading-[calc(36.5*var(--u))] font-light tracking-[-0.02em] sm:max-w-[calc(670*var(--u))]">
           <span className="text-[#231f20]">
-            At ARCHI, every office is more than a
+            At JS Home &amp; Office Care, every space is
             <br />
-            workspace—it&apos;s an experience.{" "}
+            engineered for reliability.{" "}
           </span>
           <span className="text-[#7b827b]">
-            We craft
+            Powered by
             <br />
-            designs that inspire teams, impress
+            JS Engineers, we protect comfort, safety,
             <br />
-            clients, and reflect your brand&apos;s vision.
+            and performance across Pakistan.
           </span>
         </h2>
 
@@ -63,7 +63,7 @@ export default function ExperienceStatsSection() {
         <div className="relative mt-8 sm:mt-[calc(40*var(--u))] w-full h-[220px] sm:h-[calc(414*var(--u))] overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))]">
           <Image
             src="/images/experience-office.png"
-            alt="Collaborative ARCHI office interior with planning wall, workstations, and glass partitions"
+            alt="Modern commercial office maintained by JS Home and Office Care engineering teams"
             fill
             quality={100}
             sizes="100vw"
@@ -74,7 +74,7 @@ export default function ExperienceStatsSection() {
         {/* Bottom Eyebrow + 4 Key Metrics */}
         <div className="mt-5 sm:mt-[calc(14*var(--u))]">
           <p className="text-xs sm:text-[calc(11*var(--u))] font-medium leading-none text-[#087837]">
-            Excellence in Every Detail
+            JS Engineers · Excellence Since 1999
           </p>
 
           <div className="mt-8 sm:mt-[calc(36*var(--u))] grid grid-cols-2 gap-y-8 gap-x-4 sm:flex sm:items-start sm:justify-between">

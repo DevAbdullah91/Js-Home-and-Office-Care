@@ -10,9 +10,9 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "JS Engineers — Elevate Your Workspace",
+  title: "JS Home & Office Care — By JS Engineers",
   description:
-    "JS Engineers delivers high-end residential and commercial developments with a focus on quality, detail, and modern living.",
+    "JS Home & Office Care by JS Engineers delivers trusted HVAC, firefighting, plumbing, building automation, and full-service residential and corporate facility care across Pakistan.",
 };
 
 export default function RootLayout({

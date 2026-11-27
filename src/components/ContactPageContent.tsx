@@ -7,42 +7,42 @@ import { JsEngineersLogo, JsMarkWatermark } from "./JsEngineersLogo";
 import CtaFooterSection from "./CtaFooterSection";
 
 const DISCIPLINES = [
-  "Office Architecture",
-  "Structural Engineering",
-  "MEP Systems",
-  "Turnkey Build",
+  "JS Home Care",
+  "Office AMC",
+  "HVAC & Chiller",
+  "Firefighting & MEP",
 ] as const;
 
 const BUDGET_RANGES = [
-  "< $250K",
-  "$250K – $1M",
-  "$1M – $5M",
-  "$5M+",
+  "Home / Villa",
+  "Office Suite",
+  "Commercial Tower",
+  "Industrial Site",
 ] as const;
 
 const NEXT_STEPS = [
   {
     num: "01",
-    title: "Scope Review Within 24h",
-    desc: "A principal architect or structural lead reviews your brief, drawings, and timeline.",
+    title: "Technical Review Within 24h",
+    desc: "Our Karachi or Islamabad engineering desk reviews your HVAC, firefighting, plumbing, or maintenance scope.",
   },
   {
     num: "02",
-    title: "Site & Feasibility Call",
-    desc: "We align on technical constraints, regulatory permits, and preliminary budget targets.",
+    title: "On-Site Inspection & Survey",
+    desc: "We inspect your home, office, or plant room equipment, airflow, and safety systems directly on site.",
   },
   {
     num: "03",
-    title: "Tailored Proposal & Schedule",
-    desc: "Receive a clear deliverable roadmap with fixed milestones and team assignments.",
+    title: "Clear Quote & Execution Plan",
+    desc: "Receive an itemized BoQ, preventive AMC schedule, or rapid mobilization timeline.",
   },
 ] as const;
 
 export default function ContactPageContent() {
   const [selectedDiscipline, setSelectedDiscipline] = useState<string>(
-    "Office Architecture"
+    "JS Home Care"
   );
-  const [selectedBudget, setSelectedBudget] = useState<string>("$250K – $1M");
+  const [selectedBudget, setSelectedBudget] = useState<string>("Office Suite");
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [company, setCompany] = useState("");
@@ -99,12 +99,12 @@ export default function ContactPageContent() {
           <div className="mt-10 flex flex-col justify-between gap-6 sm:mt-0 sm:flex-row sm:items-end">
             <div className="sm:max-w-[calc(490*var(--u))] animate-hero-fade-up">
               <span className="inline-flex items-center text-xs sm:text-[calc(10.5*var(--u))] font-medium tracking-[0.04em] uppercase text-[#0c9b49]">
-                Start a Conversation
+                JS Home &amp; Office Care · Contact
               </span>
               <h1 className="mt-3 sm:mt-[calc(10*var(--u))] text-[38px] leading-[1.06] sm:text-[calc(56*var(--u))] sm:leading-[calc(60*var(--u))] font-light tracking-[-0.02em] text-white">
-                Let&apos;s Build Something
+                Trusted Care For
                 <br />
-                Enduring Together.
+                Homes &amp; Offices.
               </h1>
             </div>
 
@@ -113,22 +113,22 @@ export default function ContactPageContent() {
               style={{ animationDelay: "80ms" }}
             >
               <p className="text-[13px] leading-[1.45] sm:text-[calc(11.5*var(--u))] sm:leading-[calc(16*var(--u))] font-light text-white/90">
-                Share your project brief, site location, or structural inquiry.
-                Our principal engineers respond within one business day.
+                Reach JS Engineers for HVAC installations, firefighting audits,
+                plumbing, and home or corporate maintenance across Pakistan.
               </p>
 
               <div className="mt-3 sm:mt-[calc(12*var(--u))] flex flex-wrap gap-2 sm:gap-[calc(6*var(--u))]">
                 <a
-                  href="mailto:hello@archiof.com"
+                  href="mailto:info@jsengineers.pk"
                   className="inline-flex items-center rounded-full border border-[#0c9b49]/80 bg-[#087837]/45 px-3.5 py-1.5 sm:px-[calc(12*var(--u))] sm:py-[calc(5*var(--u))] text-[11px] sm:text-[calc(9*var(--u))] font-light text-white transition-colors hover:bg-[#087837]/80"
                 >
-                  hello@archiof.com
+                  info@jsengineers.pk
                 </a>
                 <a
                   href="#inquiry-form"
                   className="inline-flex items-center rounded-full border border-white/30 bg-white/[0.05] px-3.5 py-1.5 sm:px-[calc(12*var(--u))] sm:py-[calc(5*var(--u))] text-[11px] sm:text-[calc(9*var(--u))] font-light text-white/90 transition-colors hover:border-[#0c9b49]"
                 >
-                  Project Brief ↓
+                  Request Quote ↓
                 </a>
               </div>
             </div>
@@ -148,13 +148,13 @@ export default function ContactPageContent() {
             <div className="flex items-center justify-between gap-4 border-b border-[#e6e8e6] pb-4 sm:pb-[calc(16*var(--u))]">
               <div>
                 <p className="text-xs sm:text-[calc(10.5*var(--u))] font-medium text-[#087837]">
-                  Project Brief
+                  Service Request
                 </p>
                 <h2 className="mt-1 sm:mt-[calc(4*var(--u))] text-2xl sm:text-[calc(24*var(--u))] font-light tracking-[-0.015em] text-[#231f20]">
-                  Tell us about your workspace.
+                  Tell us about your home or office.
                 </h2>
               </div>
-              <span className="hidden sm:inline-flex items-center rounded-full border border-[#087837]/25 bg-[#087837]/10 px-[calc(10*var(--u))] py-[calc(4*var(--u))] text-[calc(8.5*var(--u))] font-medium text-[#087837]">
+              <span className="hidden sm:inline-flex shrink-0 whitespace-nowrap items-center rounded-full border border-[#087837]/25 bg-[#087837]/10 px-[calc(10*var(--u))] py-[calc(4*var(--u))] text-[calc(8.5*var(--u))] font-medium text-[#087837]">
                 24h Response SLA
               </span>
             </div>
@@ -215,10 +215,10 @@ export default function ContactPageContent() {
                   </div>
                 </div>
 
-                {/* Budget Selector */}
+                {/* Property Type Selector */}
                 <div>
                   <label className="block text-xs sm:text-[calc(9.5*var(--u))] font-medium text-[#231f20]/80">
-                    Estimated Project Scope
+                    Property Type / Scope
                   </label>
                   <div className="mt-2 sm:mt-[calc(8*var(--u))] flex flex-wrap gap-2 sm:gap-[calc(6*var(--u))]">
                     {BUDGET_RANGES.map((range) => {
@@ -256,7 +256,7 @@ export default function ContactPageContent() {
                       required
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
-                      placeholder="Alex Mercer"
+                      placeholder="Hamza Siddiqui"
                       className="mt-1.5 sm:mt-[calc(5*var(--u))] w-full rounded-lg sm:rounded-[calc(8*var(--u))] border border-[#dce0dc] bg-white px-3.5 py-2.5 sm:px-[calc(12*var(--u))] sm:py-[calc(9*var(--u))] text-xs sm:text-[calc(10*var(--u))] text-[#231f20] placeholder:text-[#231f20]/35 focus:border-[#087837] focus:outline-none transition-colors select-text"
                     />
                   </div>
@@ -266,7 +266,7 @@ export default function ContactPageContent() {
                       htmlFor="contact-email"
                       className="block text-xs sm:text-[calc(9.2*var(--u))] font-medium text-[#231f20]/80"
                     >
-                      Work Email *
+                      Email Address *
                     </label>
                     <input
                       id="contact-email"
@@ -274,7 +274,7 @@ export default function ContactPageContent() {
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      placeholder="alex@company.com"
+                      placeholder="name@company.pk"
                       className="mt-1.5 sm:mt-[calc(5*var(--u))] w-full rounded-lg sm:rounded-[calc(8*var(--u))] border border-[#dce0dc] bg-white px-3.5 py-2.5 sm:px-[calc(12*var(--u))] sm:py-[calc(9*var(--u))] text-xs sm:text-[calc(10*var(--u))] text-[#231f20] placeholder:text-[#231f20]/35 focus:border-[#087837] focus:outline-none transition-colors select-text"
                     />
                   </div>
@@ -284,14 +284,14 @@ export default function ContactPageContent() {
                       htmlFor="contact-company"
                       className="block text-xs sm:text-[calc(9.2*var(--u))] font-medium text-[#231f20]/80"
                     >
-                      Company / Studio
+                      Company / Residence
                     </label>
                     <input
                       id="contact-company"
                       type="text"
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
-                      placeholder="Orbizen Studio"
+                      placeholder="Organization or Residence Name"
                       className="mt-1.5 sm:mt-[calc(5*var(--u))] w-full rounded-lg sm:rounded-[calc(8*var(--u))] border border-[#dce0dc] bg-white px-3.5 py-2.5 sm:px-[calc(12*var(--u))] sm:py-[calc(9*var(--u))] text-xs sm:text-[calc(10*var(--u))] text-[#231f20] placeholder:text-[#231f20]/35 focus:border-[#087837] focus:outline-none transition-colors select-text"
                     />
                   </div>
@@ -301,14 +301,14 @@ export default function ContactPageContent() {
                       htmlFor="contact-location"
                       className="block text-xs sm:text-[calc(9.2*var(--u))] font-medium text-[#231f20]/80"
                     >
-                      Project City / Site
+                      City / Area
                     </label>
                     <input
                       id="contact-location"
                       type="text"
                       value={location}
                       onChange={(e) => setLocation(e.target.value)}
-                      placeholder="New York · Midtown"
+                      placeholder="Karachi · Shahrah-e-Faisal"
                       className="mt-1.5 sm:mt-[calc(5*var(--u))] w-full rounded-lg sm:rounded-[calc(8*var(--u))] border border-[#dce0dc] bg-white px-3.5 py-2.5 sm:px-[calc(12*var(--u))] sm:py-[calc(9*var(--u))] text-xs sm:text-[calc(10*var(--u))] text-[#231f20] placeholder:text-[#231f20]/35 focus:border-[#087837] focus:outline-none transition-colors select-text"
                     />
                   </div>
@@ -319,21 +319,21 @@ export default function ContactPageContent() {
                     htmlFor="contact-message"
                     className="block text-xs sm:text-[calc(9.2*var(--u))] font-medium text-[#231f20]/80"
                   >
-                    Project Brief & Target Timeline
+                    Service Details &amp; Preferred Date
                   </label>
                   <textarea
                     id="contact-message"
                     rows={4}
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
-                    placeholder="Share approximate floor area (sq ft), site condition (shell & core or renovation), and desired move-in quarter..."
+                    placeholder="Share your HVAC, firefighting, plumbing, or home/office maintenance needs and city..."
                     className="mt-1.5 sm:mt-[calc(5*var(--u))] w-full rounded-lg sm:rounded-[calc(8*var(--u))] border border-[#dce0dc] bg-white px-3.5 py-2.5 sm:px-[calc(12*var(--u))] sm:py-[calc(9*var(--u))] text-xs sm:text-[calc(10*var(--u))] text-[#231f20] placeholder:text-[#231f20]/35 focus:border-[#087837] focus:outline-none transition-colors resize-none select-text"
                   />
                 </div>
 
                 <div className="flex flex-wrap items-center justify-between gap-4 pt-1">
                   <span className="text-[11px] sm:text-[calc(8.8*var(--u))] font-light text-[#5c5c5c]">
-                    NDA protection available upon initial request.
+                    Direct WhatsApp also available on +92 301 9364407.
                   </span>
 
                   <button
@@ -364,24 +364,24 @@ export default function ContactPageContent() {
                   Direct Engineering Desk
                 </p>
                 <a
-                  href="mailto:hello@archiof.com"
+                  href="mailto:info@jsengineers.pk"
                   className="mt-1 block text-xl sm:text-[calc(20*var(--u))] font-normal tracking-[-0.015em] text-white hover:underline"
                 >
-                  hello@archiof.com
+                  info@jsengineers.pk
                 </a>
 
                 <div className="mt-4 sm:mt-[calc(14*var(--u))] flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/90">
                   <div>
                     <span className="block text-[10px] sm:text-[calc(8*var(--u))] text-white/70">
-                      Phone
+                      Karachi · Islamabad
                     </span>
-                    +1 (555) 284-9100
+                    021-34320361 · 051-8990621
                   </div>
                   <div>
                     <span className="block text-[10px] sm:text-[calc(8*var(--u))] text-white/70">
-                      Studio Hours
+                      WhatsApp Support
                     </span>
-                    Mon – Fri · 8:30 – 18:00
+                    +92 301 9364407
                   </div>
                 </div>
               </div>
@@ -390,25 +390,27 @@ export default function ContactPageContent() {
             {/* Dark Charcoal Office Locations Card */}
             <article className="rounded-2xl sm:rounded-[calc(12*var(--u))] bg-[#231f20] p-6 sm:p-[calc(22*var(--u))] text-white">
               <span className="text-[11px] sm:text-[calc(9*var(--u))] font-medium text-[#0c9b49]">
-                STUDIO LOCATIONS
+                OUR OFFICES · PAKISTAN
               </span>
 
               <div className="mt-4 sm:mt-[calc(14*var(--u))] space-y-4 sm:space-y-[calc(14*var(--u))]">
                 <div className="border-b border-white/10 pb-3 sm:pb-[calc(12*var(--u))]">
                   <h3 className="text-sm sm:text-[calc(12.5*var(--u))] font-normal text-white">
-                    Headquarters & Engineering Lab
+                    Head Office — Karachi
                   </h3>
                   <p className="mt-1 text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/75">
-                    440 Lexington Avenue, Suite 1400 · Design District
+                    Office # 506, 5th Floor, M. Yousuf Chamber, Plot No: A-30,
+                    Block 7/8, K.C.H.S.U., Main Shahrah-e-Faisal, Karachi
                   </p>
                 </div>
 
                 <div>
                   <h3 className="text-sm sm:text-[calc(12.5*var(--u))] font-normal text-white">
-                    Architectural Fit-Out Workshop
+                    Regional Office — Islamabad
                   </h3>
                   <p className="mt-1 text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/75">
-                    118 Industrial Loft Row · Custom Joinery & Mockups
+                    1st Floor, Plaza No. 25, Westeria Road, Phase II, Islamabad
+                    (Near Giga Mall / World Trade Center)
                   </p>
                 </div>
               </div>

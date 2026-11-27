@@ -8,32 +8,32 @@ import { JsEngineersLogo, JsMarkWatermark } from "./JsEngineersLogo";
 import CtaFooterSection from "./CtaFooterSection";
 
 const ABOUT_TAGS = [
-  "Architecture",
-  "StructuralEngineering",
-  "WorkspaceDesign",
-  "TurnkeyDelivery",
+  "HomeCare",
+  "OfficeCare",
+  "HVACSystems",
+  "FireProtection",
 ] as const;
 
 const PILLARS = [
   {
     number: "01",
-    title: "Structural Precision",
+    title: "HVAC & MEP Precision",
     description:
-      "Every steel frame, glazing system, and load-bearing element is engineered for enduring safety, acoustic calm, and clean architectural spans.",
+      "Chillers, AHUs, FCUs, VRF systems, SMACNA ducting, and utility piping engineered and maintained for quiet, uninterrupted performance.",
     tone: "dark" as const,
   },
   {
     number: "02",
-    title: "Sustainable Craft",
+    title: "Safety & Smart Systems",
     description:
-      "We integrate daylight modeling, energy-efficient MEP systems, and low-impact materials to build workspaces that respect tomorrow.",
+      "NFPA-compliant firefighting, smoke detection, and Building Automation (BAS & IoT) protecting modern homes and corporate facilities.",
     tone: "green" as const,
   },
   {
     number: "03",
-    title: "Turnkey Execution",
+    title: "Home & Office Care",
     description:
-      "From feasibility and concept sketches to engineering sign-off and final handover, one multidisciplinary team owns every detail.",
+      "Owned by JS Engineers—delivering fast preventive maintenance, repair, and installation across Karachi, Islamabad, and Lahore since 1999.",
     tone: "light" as const,
   },
 ];
@@ -42,107 +42,107 @@ const PROCESS_STEPS = [
   {
     id: "discovery",
     number: "01",
-    shortTitle: "Discovery & Feasibility",
-    title: "Discovery & Site Feasibility",
-    timeline: "Phase 01 · Weeks 1–2",
+    shortTitle: "Site Survey & Audit",
+    title: "Site Survey & Engineering Audit",
+    timeline: "Phase 01 · Days 1–3",
     metricValue: "360°",
-    metricLabel: "Structural & Site Audit",
+    metricLabel: "HVAC, Fire & MEP Audit",
     description:
-      "We evaluate structural constraints, circulation potential, daylight orientation, and brand objectives before drawing a single line.",
+      "Our engineers inspect cooling loads, airflow balance, electrical capacity, water networks, and life-safety compliance on site.",
     deliverables: [
-      "Structural & MEP capacity survey",
-      "Daylight, acoustic & zoning brief",
-      "Target schedule & budget roadmap",
+      "Thermal load & HVAC equipment inspection",
+      "Fire safety, plumbing & utility check",
+      "Transparent scope & preventive timeline",
     ],
-    tags: ["SiteAudit", "Feasibility", "BrandStrategy", "SpatialBrief"],
+    tags: ["SiteSurvey", "LoadAudit", "FireCheck", "FacilityCare"],
     image: "/images/workspace-card-1.png",
-    alt: "Open-plan modern office survey and spatial feasibility planning",
+    alt: "Open-plan corporate workplace surveyed for HVAC and MEP systems",
   },
   {
     id: "engineering",
     number: "02",
-    shortTitle: "Architecture & BIM",
-    title: "Architecture & Engineering",
-    timeline: "Phase 02 · Weeks 3–6",
-    metricValue: "LOD 350",
-    metricLabel: "Coordinated BIM Model",
+    shortTitle: "System Design & BoQ",
+    title: "HVAC, Fire & Plumbing Design",
+    timeline: "Phase 02 · Weeks 1–3",
+    metricValue: "NFPA",
+    metricLabel: "ASHRAE & Civil Defense Ready",
     description:
-      "Our architects and structural/MEP engineers co-design unified BIM models so aesthetics and technical performance never compromise.",
+      "We prepare detailed mechanical, electrical, plumbing, and BAS specifications tailored to residential villas, corporate offices, and retail.",
     deliverables: [
-      "Architectural & structural stamped drawings",
-      "HVAC, electrical & smart-sensor coordination",
-      "Bespoke material & facade specification",
+      "SMACNA ducting & chiller/VRF layouts",
+      "NFPA sprinkler, alarm & hydrant schematics",
+      "Energy-saving BAS & IoT controls plan",
     ],
-    tags: ["BIMModeling", "StructuralDesign", "MEPSystems", "AcousticPlan"],
+    tags: ["ASHRAE", "SMACNA", "FireDesign", "BASControls"],
     image: "/images/card-skyline.png",
-    alt: "Modern glass high-rise architectural and structural elevation",
+    alt: "High-rise commercial building served by engineered MEP and HVAC systems",
   },
   {
     id: "execution",
     number: "03",
-    shortTitle: "Precision Build",
-    title: "Precision Build & Fit-Out",
-    timeline: "Phase 03 · Weeks 7–14",
-    metricValue: "ISO 9001",
-    metricLabel: "On-Site QA Checkpoints",
+    shortTitle: "Precision Execution",
+    title: "Installation & Fabrication",
+    timeline: "Phase 03 · Weeks 4–10",
+    metricValue: "200+",
+    metricLabel: "Skilled Engineers & Techs",
     description:
-      "Dedicated project engineers oversee fabrication tolerances, millwork craftsmanship, and site milestones with transparent weekly reporting.",
+      "Experienced project managers oversee duct fabrication, MS/SS/PPR piping, clean-zone installation, and rigorous workplace safety.",
     deliverables: [
-      "Weekly site engineering sign-offs",
-      "Custom joinery & glazing installation",
-      "Zero-compromise HSE compliance",
+      "Supervised on-site mechanical & piping works",
+      "Certified welding, insulation & duct testing",
+      "Strict occupational HSE compliance",
     ],
-    tags: ["SiteSupervision", "QualityControl", "CustomMillwork", "SafetyFirst"],
+    tags: ["SiteExecution", "Ductwork", "PipeFabrication", "SafetyFirst"],
     image: "/images/workspace-card-2.png",
-    alt: "Precision built modern office interior with linear lighting and custom joinery",
+    alt: "Corporate office interior equipped with linear lighting and climate systems",
   },
   {
     id: "handover",
     number: "04",
-    shortTitle: "Handover & Support",
-    title: "Commissioning & Handover",
-    timeline: "Phase 04 · Weeks 15–16",
+    shortTitle: "Handover & AMC Care",
+    title: "Commissioning & Ongoing Care",
+    timeline: "Phase 04 · 24/7 Support",
     metricValue: "100%",
-    metricLabel: "Systems Tested & Ready",
+    metricLabel: "Tested & Maintainable",
     description:
-      "Rigorous MEP testing, smart-building calibration, and comprehensive as-built documentation ensure day-one operational readiness.",
+      "Full system balancing, client training, and preventive maintenance contracts keep your home or office protected year-round.",
     deliverables: [
-      "Full MEP & acoustic commissioning",
-      "As-built drawings & maintenance manual",
-      "12-month post-handover engineering care",
+      "Air balancing, pressure & fire alarm testing",
+      "Preventive AHU, FCU & chiller servicing",
+      "Rapid emergency response in major cities",
     ],
-    tags: ["SmartBuilding", "Commissioning", "Turnkey", "Aftercare"],
+    tags: ["Commissioning", "PreventiveAMC", "HomeCare", "OfficeCare"],
     image: "/images/card-about.png",
-    alt: "Completed collaborative workspace ready for move-in",
+    alt: "Active modern office backed by continuous JS Home and Office Care",
   },
 ] as const;
 
 const TEAM_MEMBERS = [
   {
-    name: "Tariq Mahmood",
-    role: "Principal Structural Engineer",
-    bio: "15+ years leading high-rise commercial cores and long-span architectural structures.",
+    name: "Abdul Jabbar",
+    role: "Chief Executive Officer (CEO)",
+    bio: "15+ years leading HVAC, Firefighting, and Building Automation solutions across Pakistan with a focus on reliability.",
     image: "/images/workspace-card-2.png",
   },
   {
-    name: "Sana Khalid",
-    role: "Director of Workplace Architecture",
-    bio: "Specializes in human-centered corporate interiors, daylighting, and acoustic zoning.",
+    name: "Engr. Muhammad Tabish",
+    role: "Chief Engineering Officer",
+    bio: "20+ years directing Mechanical, HVAC, Electrical, and Plumbing projects with uncompromising safety and efficiency.",
     image: "/images/card-about.png",
   },
   {
-    name: "Omar Farooq",
-    role: "Head of Turnkey Delivery",
-    bio: "Oversees multi-disciplinary engineering coordination and zero-defect project handovers.",
+    name: "Hussain Patni",
+    role: "Director of Operations & Projects",
+    bio: "Leads planning, field coordination, and on-time MEP delivery from mobilization through preventive maintenance.",
     image: "/images/workspace-card-3.png",
   },
 ];
 
 const METRICS = [
-  { num: "10", suffix: "+", label: "Years Experience" },
-  { num: "150", suffix: "+", label: "Projects Completed" },
-  { num: "50", suffix: "+", label: "Corporate Clients" },
-  { num: "100", suffix: "%", label: "Client Satisfaction" },
+  { num: "25", suffix: "+", label: "Years Experience" },
+  { num: "1,000", suffix: "+", label: "Projects Completed" },
+  { num: "120", suffix: "+", label: "Corporate Clients" },
+  { num: "200", suffix: "+", label: "Engineering Staff" },
 ] as const;
 
 export default function AboutPageContent() {
@@ -181,25 +181,25 @@ export default function AboutPageContent() {
           <div className="mt-10 flex flex-col justify-between gap-8 sm:mt-0 sm:flex-row sm:items-end">
             <div className="sm:max-w-[calc(470*var(--u))] animate-hero-fade-up">
               <span className="inline-flex items-center gap-2 text-xs sm:text-[calc(10.5*var(--u))] font-medium tracking-[0.04em] uppercase text-[#0c9b49]">
-                About JS Engineers
+                About JS Home &amp; Office Care
               </span>
               <h1 className="mt-3 sm:mt-[calc(10*var(--u))] text-[40px] leading-[1.06] sm:text-[calc(58*var(--u))] sm:leading-[calc(62*var(--u))] font-light tracking-[-0.02em] text-white">
-                Engineering Spaces
+                Engineered Care
                 <br />
-                That Endure
+                Since 1999
               </h1>
               <div className="mt-5 sm:mt-[calc(20*var(--u))] flex flex-wrap items-center gap-3 sm:gap-[calc(10*var(--u))]">
-                <a
-                  href="#contact"
+                <Link
+                  href="/contact"
                   className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(10*var(--u))] font-medium leading-none shadow-sm transition-all duration-200 hover:brightness-110 hover:scale-[1.02]"
                 >
-                  Work With Us
-                </a>
+                  Book a Site Visit
+                </Link>
                 <Link
-                  href="/#projects"
+                  href="/services"
                   className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full border border-white/45 bg-white/[0.04] text-white text-xs sm:text-[calc(10*var(--u))] font-light leading-none backdrop-blur-[2px] transition-all duration-200 hover:border-[#0c9b49] hover:bg-[#087837]/40"
                 >
-                  View Projects
+                  Explore Services
                 </Link>
               </div>
             </div>
@@ -209,9 +209,9 @@ export default function AboutPageContent() {
               style={{ animationDelay: "80ms" }}
             >
               <p className="text-[13px] leading-[1.45] sm:text-[calc(11.5*var(--u))] sm:leading-[calc(16*var(--u))] font-light text-white/90">
-                Founded on structural rigor and architectural clarity, JS
-                Engineers unites engineering precision with thoughtful workplace
-                design for ambitious enterprises.
+                Established in Karachi in 1999, JS Engineers brings 25+ years of
+                HVAC, firefighting, plumbing, and smart MEP expertise to every
+                home and office we care for.
               </p>
 
               <div className="mt-3.5 sm:mt-[calc(14*var(--u))] flex flex-wrap gap-1.5 sm:gap-[calc(5*var(--u))]">
@@ -247,12 +247,12 @@ export default function AboutPageContent() {
       >
         <h2 className="mx-auto text-center text-[24px] leading-[1.18] sm:text-[calc(31.5*var(--u))] sm:leading-[calc(36.5*var(--u))] font-light tracking-[-0.02em] sm:max-w-[calc(680*var(--u))]">
           <span className="text-[#231f20]">
-            At JS Engineers, every project bridges structural excellence and
-            human experience.{" "}
+            From a trusted Karachi MEP contractor to Pakistan&apos;s premier
+            facility care partner.{" "}
           </span>
           <span className="text-[#7b827b]">
-            We unite architects, engineers, and builders under one roof to shape
-            resilient workspaces.
+            With 1,000+ completed installations across Karachi, Islamabad, and
+            Lahore, our 200+ team keeps critical systems running smoothly.
           </span>
         </h2>
 
@@ -306,13 +306,13 @@ export default function AboutPageContent() {
               Our Philosophy
             </p>
             <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[28px] leading-[1.08] sm:text-[calc(34*var(--u))] sm:leading-[calc(36*var(--u))] font-light tracking-[-0.02em] text-[#231f20] sm:max-w-[calc(420*var(--u))]">
-              Three principles behind every blueprint we deliver.
+              Three core pillars guiding every project and maintenance call.
             </h2>
           </div>
 
           <p className="text-xs sm:text-[calc(10.5*var(--u))] sm:leading-[calc(14*var(--u))] font-light text-[#231f20]/80 sm:max-w-[calc(220*var(--u))]">
-            Every line of engineering serves durability, spatial clarity, and
-            everyday workplace performance.
+            Safety, integrity, innovation, and technical excellence across every
+            residential and corporate engagement.
           </p>
         </div>
 
@@ -607,13 +607,13 @@ export default function AboutPageContent() {
               Leadership
             </p>
             <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[28px] leading-[1.08] sm:text-[calc(34*var(--u))] sm:leading-[calc(36*var(--u))] font-light tracking-[-0.02em] text-[#231f20]">
-              The minds guiding every build.
+              The leadership driving JS Engineers.
             </h2>
           </div>
 
           <p className="text-xs sm:text-[calc(10.5*var(--u))] sm:leading-[calc(14*var(--u))] font-light text-[#231f20]/80 sm:max-w-[calc(220*var(--u))]">
-            Senior engineers and workplace architects directly involved from
-            initial feasibility through delivery.
+            Seasoned engineering leaders guiding every installation and home &amp;
+            office care contract across Pakistan.
           </p>
         </div>
 

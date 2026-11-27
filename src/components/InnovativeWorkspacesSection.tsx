@@ -16,26 +16,26 @@ interface WorkspaceCard {
 const WORKSPACE_CARDS: WorkspaceCard[] = [
   {
     id: "workspace-1",
-    title: "Modern Office Workspace",
+    title: "Corporate Office & Facility Care",
     subtitle:
-      "Designed for productivity with a clean, functional, and contemporary layout.",
+      "End-to-end HVAC, electrical, and smart workplace upkeep engineered for zero downtime.",
     image: "/images/workspace-card-1.png",
-    alt: "Open-plan modern office with industrial ceiling frames, large windows, and ergonomic workstations",
+    alt: "Open-plan modern corporate office maintained with integrated HVAC and lighting systems",
     wide: true,
   },
   {
     id: "workspace-2",
-    title: "Modern Office Workspace",
-    multilineTitle: ["Modern Office", "Workspace"],
+    title: "Residential & Villa MEP Care",
+    multilineTitle: ["Residential &", "Villa Care"],
     image: "/images/workspace-card-2.png",
-    alt: "Contemporary dark-walled office workspace with linear LED ceiling lighting and oak desks",
+    alt: "Modern interior environment featuring precision climate control and LED illumination",
   },
   {
     id: "workspace-3",
-    title: "Modern Office Workspace",
-    multilineTitle: ["Modern Office", "Workspace"],
+    title: "Preventive Maintenance Plans",
+    multilineTitle: ["Preventive", "Maintenance"],
     image: "/images/workspace-card-3.png",
-    alt: "Warm architectural studio office with pendant lamps and collaborative wooden desks",
+    alt: "Clean climate-controlled workspace backed by JS Engineers preventive servicing",
   },
 ];
 
@@ -77,17 +77,16 @@ export default function InnovativeWorkspacesSection() {
         {/* Top Row: Heading + Supporting Copy */}
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-start">
           <h2 className="text-[30px] leading-[1.06] sm:text-[calc(34*var(--u))] sm:leading-[calc(35*var(--u))] font-light tracking-[-0.02em] text-[#231f20] sm:max-w-[calc(390*var(--u))]">
-            Innovative workspaces
+            Dependable spaces
             <br />
-            crafted for modern
+            maintained for modern
             <br />
-            businesses.
+            living &amp; work.
           </h2>
 
           <p className="text-[13px] leading-[1.35] sm:mt-[calc(23*var(--u))] sm:mr-[calc(26*var(--u))] sm:w-[calc(188*var(--u))] sm:text-[calc(10.2*var(--u))] sm:leading-[calc(13.5*var(--u))] font-light tracking-[-0.01em] text-[#231f20]/85">
-            Delivering high-quality workspaces with precision and style,
-            thoughtfully designed to support productivity and modern business
-            needs.
+            Delivering residential and commercial MEP care with precision and
+            reliability—keeping HVAC, plumbing, and safety systems peak-ready.
           </p>
         </div>
 

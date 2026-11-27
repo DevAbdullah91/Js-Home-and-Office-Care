@@ -7,162 +7,162 @@ import { JsEngineersLogo, JsMarkWatermark } from "./JsEngineersLogo";
 import CtaFooterSection from "./CtaFooterSection";
 
 const HERO_FILTERS = [
-  "Architecture",
-  "Structural",
-  "MEPSystems",
-  "TurnkeyBuild",
+  "HVACSystems",
+  "FireSafety",
+  "PlumbingWorks",
+  "SmartBAS",
 ] as const;
 
 const DISCIPLINES = [
   {
-    id: "architecture",
+    id: "hvac",
     num: "01",
-    name: "Office Architecture",
-    tagline: "Spatial concepts shaped around brand identity & daylight.",
-    turnaround: "4–6 Weeks Concept-to-Permit",
-    standard: "IBC & ASHRAE 90.1 Compliant",
+    name: "HVAC & Climate Control",
+    tagline: "Design, supply, installation & maintenance of chillers, AHUs, FCUs & VRF.",
+    turnaround: "24/7 Care & Turnkey Install",
+    standard: "ASHRAE & SMACNA Compliant",
     overview:
-      "We design contemporary commercial buildings and corporate interiors where structural spans, glass facades, and intuitive circulation elevate everyday productivity.",
+      "We engineer precision indoor comfort for residences, corporate offices, hospitals, and retail flagships—covering central HVAC plants, VRF/VRV units, duct fabrication, and preventive servicing.",
     scope: [
-      "Master spatial zoning & test-fits",
-      "Facade geometry & daylight modeling",
-      "Permit-ready architectural drawing sets",
-      "Custom reception, boardroom & focus suites",
+      "Chillers, AHUs, FCUs & VRF/VRV installation",
+      "SMACNA-compliant GI & pre-insulated ducting",
+      "Airflow balancing & preventive AMC servicing",
+      "Energy-efficient retrofits & troubleshooting",
     ],
     image: "/images/service-office.png",
-    alt: "Bright high-ceiling architectural office interior",
+    alt: "Climate-controlled architectural commercial office space",
   },
   {
-    id: "structural",
+    id: "firefighting",
     num: "02",
-    name: "Structural & Civil Engineering",
-    tagline: "High-load precision for commercial cores & long spans.",
-    turnaround: "3–5 Weeks Stamped Package",
-    standard: "ACI 318 / AISC 360 / Eurocode",
+    name: "Firefighting & Life Safety",
+    tagline: "Civil Defense approved detection, sprinkler & suppression protection.",
+    turnaround: "Certified Supply & Audit",
+    standard: "NFPA & Civil Defense Compliant",
     overview:
-      "Our structural engineers calculate every column, post-tensioned slab, and curtain-wall anchor for seismic resilience, vibration control, and clean open floor plates.",
+      "Complete fire protection engineered to save lives and protect property—from addressable smoke detection and alarms to UL/FM fire pumps, sprinklers, and hydrant systems.",
     scope: [
-      "Steel, composite & reinforced concrete frames",
-      "Seismic & wind lateral load analysis",
-      "Foundation & geotechnical coordination",
-      "Structural peer review & retrofit engineering",
+      "Automatic fire sprinklers & standpipe hydrants",
+      "Addressable smoke detection & alarm panels",
+      "Fire pump room installation & pressure testing",
+      "Clean-agent suppression for server & IT rooms",
     ],
     image: "/images/card-skyline.png",
-    alt: "High-rise glass and steel commercial tower structure",
+    alt: "High-rise building protected by integrated firefighting systems",
   },
   {
-    id: "mep",
+    id: "plumbing",
     num: "03",
-    name: "MEP & Smart Building Systems",
-    tagline: "Quiet thermal comfort, clean power & intelligent automation.",
-    turnaround: "3–4 Weeks BIM Coordinated",
-    standard: "ASHRAE / NFPA / LEED Gold Ready",
+    name: "Plumbing & Utility Piping",
+    tagline: "Reliable water supply, sanitary networks & industrial pipe fabrication.",
+    turnaround: "Full Supply, Fit & Test",
+    standard: "ASTM / ASME Engineering Standards",
     overview:
-      "Integrated mechanical, electrical, plumbing, and low-voltage engineering built to minimize lifecycle energy costs while delivering whisper-quiet indoor air quality.",
+      "JS Engineers delivers heavy-duty plumbing, MS/SS/PPR/copper pipe spools, pump stations, steam lines, and compressed-air utilities for homes and commercial facilities.",
     scope: [
-      "VRF / chilled-water HVAC & fresh-air recovery",
-      "Power distribution, UPS & smart lighting control",
-      "Fire protection, life-safety & NFPA compliance",
-      "IoT occupancy, IAQ & energy telemetry",
+      "Domestic hot/cold water & sanitary drainage",
+      "MS, SS, PPR & copper pipeline fabrication",
+      "Booster pumps, RO & utility water systems",
+      "Leak detection, valve replacement & maintenance",
     ],
     image: "/images/workspace-card-2.png",
-    alt: "Modern dark-walled office with integrated linear LED lighting and HVAC",
+    alt: "Modern interior supported by concealed MEP and plumbing networks",
   },
   {
-    id: "turnkey",
+    id: "automation",
     num: "04",
-    name: "Interior Fit-Out & Turnkey Build",
-    tagline: "Single-point execution from bare shell to move-in day.",
-    turnaround: "8–16 Weeks Full Delivery",
-    standard: "ISO 9001 Site Quality Protocol",
+    name: "Building Automation & Office Care",
+    tagline: "Smart BAS, IoT monitoring, CCTV & dedicated home/office upkeep.",
+    turnaround: "Scheduled & On-Demand",
+    standard: "ISO-Aligned Facility Protocol",
     overview:
-      "One accountable team manages procurement, custom architectural joinery, glazing partitions, MEP commissioning, and snag-free final handover.",
+      "Uniting smart controls, IP surveillance, access control, and annual maintenance contracts (AMC) so homes and busy offices stay secure, efficient, and fault-free.",
     scope: [
-      "Guaranteed-maximum-price construction management",
-      "Bespoke acoustic glazing & timber millwork",
-      "Dedicated on-site resident engineer oversight",
-      "Full commissioning & 12-month warranty support",
+      "Building Automation Systems (BAS) & IoT sensors",
+      "IP CCTV cameras & biometric access control",
+      "Preventive Home & Office Care checklists",
+      "Dedicated response teams in Karachi & Islamabad",
     ],
     image: "/images/workspace-card-3.png",
-    alt: "Finished modern architectural office fit-out with warm pendant lighting",
+    alt: "Modern workspace integrated with lighting, security, and smart controls",
   },
 ] as const;
 
 const ENGAGEMENT_MODELS = [
   {
-    tier: "Consultancy",
-    title: "Design & Engineering",
-    timeline: "4–8 Weeks",
+    tier: "Residential",
+    title: "JS Home Care",
+    timeline: "On-Demand / Plan",
     summary:
-      "Ideal for developers and teams with an appointed contractor seeking stamped architectural, structural, and MEP BIM packages.",
+      "Complete household HVAC, electrical, plumbing, smoke detector, and CCTV care delivered by JS Engineers' trained technicians.",
     features: [
-      "Concept through IFC construction drawings",
-      "Clash-free LOD 350 BIM coordination",
-      "BOQ, technical specs & tender support",
-      "Periodic site quality inspections",
+      "AC, VRF & inverter servicing & gas checks",
+      "Plumbing, pump & water tank maintenance",
+      "Smoke alarm, surge & CCTV safety checks",
+      "Priority call-out support across major cities",
     ],
     variant: "light" as const,
   },
   {
     tier: "Most Popular",
-    title: "Turnkey Design-Build",
-    timeline: "10–18 Weeks",
+    title: "Office & Commercial AMC",
+    timeline: "Annual Contract",
     summary:
-      "End-to-end single-contract accountability uniting architecture, engineering, procurement, fit-out, and commissioning.",
+      "Scheduled preventive maintenance for corporate offices, banks, healthcare facilities, and retail outlets to eliminate downtime.",
     features: [
-      "Single fixed-schedule, fixed-scope contract",
-      "In-house architects + structural/MEP engineers",
-      "Custom joinery, acoustic & smart systems",
-      "Full testing, handover & 12-month care",
+      "Monthly AHU, FCU, chiller & duct servicing",
+      "NFPA firefighting & smoke alarm inspections",
+      "Plumbing, lighting & BAS telemetry audits",
+      "Guaranteed SLA response & detailed reporting",
     ],
     variant: "green" as const,
   },
   {
-    tier: "Enterprise",
-    title: "Portfolio Advisory",
-    timeline: "Annual Retainer",
+    tier: "Turnkey MEP",
+    title: "Design & Installation",
+    timeline: "Project-Based",
     summary:
-      "Ongoing multi-site workplace standards, feasibility audits, and rapid rollouts for growing regional enterprises.",
+      "End-to-end engineering, equipment supply, duct/pipe fabrication, and commissioning for new buildings and commercial fit-outs.",
     features: [
-      "Pre-lease building & structural due diligence",
-      "Global workplace design playbook creation",
-      "Multi-city engineering standardization",
-      "Dedicated principal engineer on call",
+      "HVAC, firefighting & plumbing engineering",
+      "In-house duct & steel/pipe fabrication",
+      "Building Automation (BAS) & CCTV rollout",
+      "Full balancing, testing & handover support",
     ],
     variant: "dark" as const,
   },
 ] as const;
 
 const SECTORS = [
-  "Corporate Headquarters",
-  "Commercial Towers",
-  "Tech & R&D Studios",
-  "Executive Suites",
+  "Homes & Villas",
+  "Corporate Offices",
+  "Pharma & Cleanrooms",
+  "Retail & Hospitality",
 ] as const;
 
 const FAQS = [
   {
-    q: "How do architecture and engineering teams collaborate at JS Engineers?",
-    a: "Rather than handing drawings back and forth between separate firms, our architects, structural engineers, and MEP leads work inside one shared BIM model from day one—eliminating costly site clashes and redesign delays.",
+    q: "What is JS Home & Office Care by JS Engineers?",
+    a: "JS Home & Office Care is our dedicated residential and workplace division, bringing 25+ years of JS Engineers' industrial HVAC, firefighting, plumbing, and automation expertise directly to homeowners and corporate offices.",
   },
   {
-    q: "Can you deliver projects under a strict fixed timeline?",
-    a: "Yes. For Turnkey Design-Build engagements, we establish milestone-backed schedules during feasibility and overlap long-lead procurement with early site works to compress delivery by up to 25%.",
+    q: "Do you offer maintenance contracts for chillers, AHU, VRF & FCU systems?",
+    a: "Yes. We provide tailored Annual Maintenance Contracts (AMC) and on-demand servicing for central chillers, Air Handling Units, Fan Coil Units, VRF/VRV systems, and ducting across offices and commercial buildings.",
   },
   {
-    q: "Do you handle building permits and green certifications?",
-    a: "We prepare full authority-submission packages, life-safety compliance documentation, and energy/daylight modeling aligned with LEED and local green building codes.",
+    q: "Can you install Civil Defense compliant fire alarm and smoke detection systems?",
+    a: "Absolutely. Our firefighting division designs, supplies, and tests addressable fire alarms, smoke detectors, sprinkler networks, and hydrant systems in strict compliance with NFPA and Civil Defense regulations.",
   },
   {
-    q: "Can we engage JS Engineers for structural or MEP engineering alone?",
-    a: "Absolutely. Through our Design & Engineering Consultancy model, we regularly partner with developers, corporate landlords, and external design studios to provide stamped structural and MEP packages.",
+    q: "Which cities in Pakistan do your teams cover?",
+    a: "With our Head Office in Karachi and Regional Office in Islamabad, JS Engineers serves residential and commercial clients across Karachi, Islamabad, Rawalpindi, Lahore, Multan, and nationwide project sites.",
   },
 ] as const;
 
 export default function ServicesPageContent() {
-  const [activeFilter, setActiveFilter] = useState<string>("Architecture");
+  const [activeFilter, setActiveFilter] = useState<string>("HVACSystems");
   const [activeDisciplineId, setActiveDisciplineId] =
-    useState<string>("architecture");
+    useState<string>("hvac");
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   const activeDiscipline =
@@ -202,25 +202,25 @@ export default function ServicesPageContent() {
           <div className="mt-10 flex flex-col justify-between gap-8 sm:mt-0 sm:flex-row sm:items-end">
             <div className="sm:max-w-[calc(490*var(--u))] animate-hero-fade-up">
               <span className="inline-flex items-center text-xs sm:text-[calc(10.5*var(--u))] font-medium tracking-[0.04em] uppercase text-[#0c9b49]">
-                Engineering & Design Services
+                JS Home &amp; Office Care · Services
               </span>
               <h1 className="mt-3 sm:mt-[calc(10*var(--u))] text-[38px] leading-[1.06] sm:text-[calc(56*var(--u))] sm:leading-[calc(60*var(--u))] font-light tracking-[-0.02em] text-white">
-                Precision Engineering.
+                Precision HVAC.
                 <br />
-                Architectural Clarity.
+                Complete Facility Care.
               </h1>
               <div className="mt-5 sm:mt-[calc(20*var(--u))] flex flex-wrap items-center gap-3 sm:gap-[calc(10*var(--u))]">
                 <a
                   href="#disciplines"
                   className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(10*var(--u))] font-medium leading-none shadow-sm transition-all duration-200 hover:brightness-110 hover:scale-[1.02]"
                 >
-                  Explore Disciplines
+                  Explore Services
                 </a>
                 <a
-                  href="#contact"
+                  href="/contact"
                   className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full border border-white/45 bg-white/[0.04] text-white text-xs sm:text-[calc(10*var(--u))] font-light leading-none backdrop-blur-[2px] transition-all duration-200 hover:border-[#0c9b49] hover:bg-[#087837]/40"
                 >
-                  Request Proposal
+                  Request a Quote
                 </a>
               </div>
             </div>
@@ -230,9 +230,9 @@ export default function ServicesPageContent() {
               style={{ animationDelay: "80ms" }}
             >
               <p className="text-[13px] leading-[1.45] sm:text-[calc(11.5*var(--u))] sm:leading-[calc(16*var(--u))] font-light text-white/90">
-                Multidisciplinary architecture, structural engineering, MEP
-                systems, and turnkey fit-out delivered under one accountable
-                standard.
+                Owned by JS Engineers—providing HVAC, firefighting, plumbing,
+                building automation, and preventive home &amp; office care
+                across Pakistan.
               </p>
 
               <div className="mt-3.5 sm:mt-[calc(14*var(--u))] flex flex-wrap gap-1.5 sm:gap-[calc(5*var(--u))]">
@@ -275,13 +275,13 @@ export default function ServicesPageContent() {
               Core Disciplines
             </p>
             <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[28px] leading-[1.08] sm:text-[calc(35*var(--u))] sm:leading-[calc(37*var(--u))] font-light tracking-[-0.02em] text-[#231f20] sm:max-w-[calc(440*var(--u))]">
-              Four integrated practices powering modern workplaces.
+              Four core divisions protecting every home &amp; office.
             </h2>
           </div>
 
           <p className="text-xs sm:text-[calc(10.5*var(--u))] sm:leading-[calc(14*var(--u))] font-light text-[#231f20]/75 sm:max-w-[calc(220*var(--u))]">
-            Select any discipline to inspect its technical deliverables,
-            standards, and typical delivery timeline.
+            Select any engineering division to review technical deliverables,
+            standards, and maintenance support.
           </p>
         </div>
 
@@ -417,24 +417,24 @@ export default function ServicesPageContent() {
         </div>
 
         <div className="mt-8 sm:mt-[calc(30*var(--u))] grid grid-cols-1 gap-4 sm:grid-cols-12 sm:gap-[calc(12*var(--u))]">
-          {/* Wide Charcoal Card: BIM */}
+          {/* Wide Charcoal Card: Smart Engineering */}
           <article className="sm:col-span-7 relative overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] bg-[#231f20] p-6 sm:p-[calc(24*var(--u))] min-h-[200px] sm:min-h-[calc(195*var(--u))] text-white flex flex-col justify-between">
             <JsMarkWatermark className="pointer-events-none absolute -bottom-4 -right-4 w-32 h-32 sm:w-[calc(110*var(--u))] sm:h-[calc(110*var(--u))] text-white/[0.05]" />
             <div className="flex items-center justify-between">
               <span className="text-xs sm:text-[calc(10*var(--u))] font-medium text-[#0c9b49]">
-                01 / DIGITAL TWIN
+                01 / SMART BAS &amp; IOT
               </span>
               <span className="text-xl sm:text-[calc(22*var(--u))] font-light text-white/90">
-                LOD 400
+                24/7 Care
               </span>
             </div>
             <div className="mt-6 sm:mt-[calc(20*var(--u))] sm:max-w-[calc(360*var(--u))]">
               <h3 className="text-xl sm:text-[calc(19*var(--u))] font-light text-white">
-                Clash-Free BIM & Digital Coordination
+                Intelligent Controls &amp; Preventive Diagnostics
               </h3>
               <p className="mt-2 sm:mt-[calc(6*var(--u))] text-xs sm:text-[calc(10*var(--u))] sm:leading-[calc(14*var(--u))] font-light text-white/78">
-                Full 3D structural, architectural, and MEP federation catches
-                conflicts virtually before a single beam or duct reaches site.
+                Building automation and IoT telemetry keep HVAC temperatures,
+                fire panels, and power systems monitored before faults occur.
               </p>
             </div>
           </article>
@@ -456,40 +456,40 @@ export default function ServicesPageContent() {
                 -35%
               </p>
               <h3 className="mt-2 sm:mt-[calc(6*var(--u))] text-lg sm:text-[calc(16*var(--u))] font-light text-white">
-                Operational Energy Reduction
+                HVAC Energy Optimization
               </h3>
               <p className="mt-1 sm:mt-[calc(4*var(--u))] text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/88">
-                High-efficiency glazing, solar orientation & heat-recovery HVAC.
+                High-efficiency chillers, VRF balancing &amp; sustainable MEP tuning.
               </p>
             </div>
           </article>
 
-          {/* Light Card: Acoustic */}
+          {/* Light Card: Life Safety */}
           <article className="sm:col-span-5 rounded-xl sm:rounded-[calc(12*var(--u))] border border-[#e3e7e3] bg-white p-6 sm:p-[calc(24*var(--u))] min-h-[190px] sm:min-h-[calc(185*var(--u))] flex flex-col justify-between">
             <div className="flex items-center justify-between">
               <span className="text-xs sm:text-[calc(10*var(--u))] font-medium text-[#087837]">
-                03 / ACOUSTIC CALM
+                03 / COMPLIANCE
               </span>
               <span className="text-xl sm:text-[calc(20*var(--u))] font-light text-[#231f20]">
-                NC-30
+                NFPA
               </span>
             </div>
             <div className="mt-6 sm:mt-[calc(18*var(--u))]">
               <h3 className="text-lg sm:text-[calc(17*var(--u))] font-light text-[#231f20]">
-                Acoustic & Daylight Comfort
+                Civil Defense &amp; Sterile HVAC
               </h3>
               <p className="mt-1.5 sm:mt-[calc(6*var(--u))] text-xs sm:text-[calc(10*var(--u))] sm:leading-[calc(14*var(--u))] font-light text-[#5c5c5c]">
-                Double-glazed executive partitions, baffled ceilings, and
-                glare-free circadian lighting calibrated for deep focus.
+                Trusted by pharma leaders and commercial towers for cleanroom
+                airflow and code-certified fire safety systems.
               </p>
             </div>
           </article>
 
-          {/* Wide Photo Card: Turnkey */}
+          {/* Wide Photo Card: Nationwide Delivery */}
           <article className="sm:col-span-7 relative overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] min-h-[190px] sm:min-h-[calc(185*var(--u))] flex flex-col justify-end p-6 sm:p-[calc(24*var(--u))] text-white">
             <Image
               src="/images/workspace-card-1.png"
-              alt="Completed collaborative modern office"
+              alt="Completed commercial office maintained by JS Engineers"
               fill
               loading="eager"
               quality={100}
@@ -502,14 +502,14 @@ export default function ServicesPageContent() {
             />
             <div className="relative z-10 sm:max-w-[calc(380*var(--u))]">
               <span className="text-xs sm:text-[calc(9.5*var(--u))] font-medium text-[#6ee7a0]">
-                04 / SINGLE-POINT DELIVERY
+                04 / NATIONWIDE PRESENCE
               </span>
               <h3 className="mt-1 sm:mt-[calc(4*var(--u))] text-xl sm:text-[calc(19*var(--u))] font-light text-white">
-                Guaranteed Schedule & Zero-Defect Handover
+                1,000+ Projects Delivered Across Pakistan
               </h3>
               <p className="mt-1.5 sm:mt-[calc(5*var(--u))] text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/85">
-                Transparent milestone sign-offs from site mobilization to final
-                testing.
+                Backed by 25+ years of JS Engineers field expertise in Karachi,
+                Islamabad, and Lahore.
               </p>
             </div>
           </article>

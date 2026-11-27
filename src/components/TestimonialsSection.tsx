@@ -15,31 +15,45 @@ interface Testimonial {
 
 const TESTIMONIALS: Testimonial[] = [
   {
-    id: "anis",
-    rating: "4.8",
+    id: "getz-pharma",
+    rating: "4.9",
     quote: [
-      '"From concept to completion,',
-      "the ARCHI team delivered a",
-      "workspace that perfectly",
-      'reflects our brand identity."',
+      '"JS Engineers delivered our',
+      "sterile HVAC and firefighting",
+      "systems with remarkable",
+      'precision and reliability."',
     ],
-    author: "Anis Morsalin",
-    role: "Head of Orbizen Studio",
-    company: "Orbizen Studio",
+    author: "Facilities Engineering",
+    role: "Sterile HVAC & Fire Safety",
+    company: "Getz Pharma",
     avatar: "/images/avatar-anis.png",
   },
   {
-    id: "elena",
+    id: "medtronic",
     rating: "4.9",
     quote: [
-      '"Every architectural detail',
-      "transformed how our team",
-      "collaborates, creating calm",
-      'focus and lasting energy."',
+      '"From AHU and FCU setups to',
+      "proactive maintenance in",
+      "Karachi, their team keeps",
+      'our critical spaces online."',
     ],
-    author: "Elena Vance",
-    role: "VP Workplace, Northstar",
-    company: "Northstar Labs",
+    author: "Operations Management",
+    role: "AHU & FCU Care Partner",
+    company: "Medtronic",
+    avatar: "/images/avatar-anis.png",
+  },
+  {
+    id: "gulahmed",
+    rating: "4.9",
+    quote: [
+      '"Across flagship retail and',
+      "production spaces, JS delivers",
+      "consistent HVAC and fire",
+      'safety performance on time."',
+    ],
+    author: "Project Engineering",
+    role: "HVAC & Fire Protection",
+    company: "Gul Ahmed",
     avatar: "/images/avatar-anis.png",
   },
 ];
@@ -71,180 +85,6 @@ function ArrowIcon({ direction }: { direction: "left" | "right" }) {
         />
       )}
     </svg>
-  );
-}
-
-function NpmLogo() {
-  return (
-    <svg
-      viewBox="0 0 54 21"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-label="npm"
-      className="h-3.5 sm:h-[calc(14*var(--u))] w-auto"
-    >
-      <path
-        d="M1 1H53V18H27V20.5H15V18H1V1Z"
-        stroke="#111111"
-        strokeWidth="2.2"
-      />
-      <path d="M5 5V15H8.5V8H11.5V15H15V5H5Z" fill="#111111" />
-      <path
-        d="M19 5V17.5H22.5V15H29V5H19ZM25.5 12H22.5V8H25.5V12Z"
-        fill="#111111"
-      />
-      <path
-        d="M33 5V15H36.5V8H39.5V15H42.5V8H45.5V15H49V5H33Z"
-        fill="#111111"
-      />
-    </svg>
-  );
-}
-
-function PwaLogo() {
-  return (
-    <svg
-      viewBox="0 0 60 22"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-label="PWA"
-      className="h-3.5 sm:h-[calc(14*var(--u))] w-auto"
-    >
-      <path
-        d="M2 20V3H10.5C14.2 3 16.5 5.2 16.5 8.6C16.5 12 14.2 14.2 10.5 14.2H6.2V20H2ZM6.2 10.7H10C11.6 10.7 12.5 9.9 12.5 8.6C12.5 7.3 11.6 6.5 10 6.5H6.2V10.7Z"
-        fill="#111111"
-      />
-      <path
-        d="M18 3H22.2L25.4 13.8L29.1 3H33.1L36.7 13.8L40 3H44.2L38.6 20H34.7L31.1 9.5L27.4 20H23.6L18 3Z"
-        fill="#111111"
-      />
-      <path
-        d="M42.8 20L49.5 3H53.8L59.5 20H55.1L54 16.4H48.9L47.7 20H42.8ZM49.9 13H53L51.5 7.9L49.9 13Z"
-        fill="#111111"
-      />
-    </svg>
-  );
-}
-
-function BoxLogo() {
-  return (
-    <svg
-      viewBox="0 0 46 24"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-label="box"
-      className="h-4 sm:h-[calc(19*var(--u))] w-auto"
-    >
-      <path
-        d="M3 2V22M3 15C3 11.4 5.9 8.5 9.5 8.5C13.1 8.5 16 11.4 16 15C16 18.6 13.1 21.5 9.5 21.5C5.9 21.5 3 18.6 3 15Z"
-        stroke="#111111"
-        strokeWidth="3.1"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <circle
-        cx="24.5"
-        cy="15"
-        r="6.5"
-        stroke="#111111"
-        strokeWidth="3.1"
-      />
-      <path
-        d="M34 9L43 21M43 9L34 21"
-        stroke="#111111"
-        strokeWidth="3.1"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
-
-function SassLogo() {
-  return (
-    <svg
-      viewBox="0 0 74 44"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-label="Sass"
-      className="h-5 sm:h-[calc(24*var(--u))] w-auto"
-    >
-      <text
-        x="2"
-        y="33"
-        fill="#111111"
-        fontSize="31"
-        fontStyle="italic"
-        fontWeight="600"
-        fontFamily="Georgia, 'Times New Roman', serif"
-        letterSpacing="-1"
-      >
-        Sass
-      </text>
-    </svg>
-  );
-}
-
-function DiggLogo() {
-  return (
-    <svg
-      viewBox="0 0 56 32"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-label="digg"
-      className="h-5 sm:h-[calc(21*var(--u))] w-auto"
-    >
-      {/* d */}
-      <path
-        d="M9 1H14V22H2V9H9V1ZM6 13V18H9V13H6Z"
-        fill="#111111"
-      />
-      {/* i */}
-      <rect x="17" y="1" width="5" height="5" fill="#111111" />
-      <rect x="17" y="9" width="5" height="13" fill="#111111" />
-      {/* g */}
-      <path
-        d="M25 9H37V29H25V24H32V22H25V9ZM30 13V18H32V13H30Z"
-        fill="#111111"
-      />
-      {/* g */}
-      <path
-        d="M40 9H52V29H40V24H47V22H40V9ZM45 13V18H47V13H45Z"
-        fill="#111111"
-      />
-    </svg>
-  );
-}
-
-function MacOsLogo() {
-  return (
-    <span
-      aria-label="macOS"
-      className="text-base sm:text-[calc(17*var(--u))] font-medium leading-none tracking-[-0.025em] text-[#111111]"
-    >
-      macOS
-    </span>
-  );
-}
-
-function PimjoLogo() {
-  return (
-    <div className="inline-flex items-center gap-1.5 sm:gap-[calc(5*var(--u))]">
-      <svg
-        viewBox="0 0 20 22"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true"
-        className="w-3.5 h-4 sm:w-[calc(14*var(--u))] sm:h-[calc(16*var(--u))]"
-      >
-        <path
-          d="M10 1C5.03 1 1 5.03 1 10V21L5.8 17.5C7.05 18.45 8.48 19 10 19C14.97 19 19 14.97 19 10C19 5.03 14.97 1 10 1ZM10 13.8C7.9 13.8 6.2 12.1 6.2 10C6.2 7.9 7.9 6.2 10 6.2C12.1 6.2 13.8 7.9 13.8 10C13.8 12.1 12.1 13.8 10 13.8Z"
-          fill="#111111"
-        />
-      </svg>
-      <span className="text-sm sm:text-[calc(13.5*var(--u))] font-medium leading-none tracking-[0.02em] text-[#111111]">
-        PIMJO
-      </span>
-    </div>
   );
 }
 
@@ -302,9 +142,9 @@ export default function TestimonialsSection() {
                 {current.rating}
               </p>
               <p className="mt-3 sm:mt-[calc(13*var(--u))] text-xs sm:text-[calc(10.5*var(--u))] leading-none">
-                <span className="font-normal text-[#231f20]/65">Trusted </span>
+                <span className="font-normal text-[#231f20]/65">Rated </span>
                 <span className="font-medium text-[#231f20]">
-                  by clients worldwide.
+                  by 120+ clients in Pakistan.
                 </span>
               </p>
             </div>
@@ -352,17 +192,26 @@ export default function TestimonialsSection() {
         {/* Bottom Logos Row */}
         <div className="mt-12 sm:mt-[calc(41*var(--u))]">
           <p className="text-xs sm:text-[calc(12*var(--u))] font-normal leading-none text-[#111111]">
-            Working with Companys that matter
+            Trusted by leading brands across Pakistan
           </p>
 
           <div className="mt-7 sm:mt-[calc(28*var(--u))] flex flex-wrap items-center justify-between gap-6 sm:gap-0 sm:px-[calc(11*var(--u))] sm:pr-[calc(16*var(--u))]">
-            <NpmLogo />
-            <PwaLogo />
-            <BoxLogo />
-            <SassLogo />
-            <DiggLogo />
-            <MacOsLogo />
-            <PimjoLogo />
+            {[
+              "GETZ PHARMA",
+              "Medtronic",
+              "KFC",
+              "Gul Ahmed",
+              "Abbott",
+              "Allied Bank",
+              "PC Hotel",
+            ].map((brand) => (
+              <span
+                key={brand}
+                className="text-sm sm:text-[calc(13.5*var(--u))] font-medium leading-none tracking-[-0.015em] text-[#231f20]/80"
+              >
+                {brand}
+              </span>
+            ))}
           </div>
         </div>
       </div>

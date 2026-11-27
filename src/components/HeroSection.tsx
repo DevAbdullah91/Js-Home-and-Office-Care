@@ -5,10 +5,10 @@ import { useState, type CSSProperties } from "react";
 import { SiteHeader } from "./SiteHeader";
 
 const TAG_ITEMS = [
-  "LuxuryOffice",
-  "WorkspaceInnovation",
-  "OfficeDesign",
-  "SmartOffice",
+  "HomeCare",
+  "OfficeCare",
+  "HVACSystems",
+  "SmartMEP",
 ] as const;
 
 export default function HeroSection() {
@@ -46,17 +46,17 @@ export default function HeroSection() {
           {/* Left Column: Headline & Primary CTA */}
           <div className="sm:max-w-[calc(460*var(--u))] animate-hero-fade-up">
             <h1 className="text-[48px] leading-[1.06] sm:text-[calc(69*var(--u))] font-light sm:leading-[calc(73*var(--u))] tracking-[-0.012em] text-white">
-              Elevate Your
+              JS Home &amp;
               <br />
-              Workspace
+              Office Care
             </h1>
 
             <div className="mt-5 sm:mt-[calc(21*var(--u))]">
               <a
-                href="#start-project"
+                href="/contact"
                 className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(26*var(--u))] sm:px-[calc(17*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(10*var(--u))] font-medium leading-none tracking-[-0.005em] shadow-[0_2px_8px_rgba(0,0,0,0.16)] transition-all duration-200 hover:brightness-110 hover:scale-[1.02] active:scale-[0.98]"
               >
-                Start Your Project
+                Book a Site Visit
               </a>
             </div>
           </div>
@@ -67,11 +67,11 @@ export default function HeroSection() {
             style={{ animationDelay: "80ms" }}
           >
             <p className="text-[14px] leading-[1.4] sm:text-[calc(13*var(--u))] font-light sm:leading-[calc(17.5*var(--u))] tracking-[-0.015em] text-white/92">
-              ARCHI delivers high-end residential
+              Owned by JS Engineers, delivering
               <br />
-              developments with a focus on
+              trusted HVAC, MEP, and complete
               <br />
-              quality, detail, and modern living.
+              home and office care since 1999.
             </p>
 
             <div className="mt-3.5 sm:mt-[calc(15*var(--u))] flex flex-wrap gap-x-1.5 gap-y-1.5 sm:gap-x-[calc(5*var(--u))] sm:gap-y-[calc(3*var(--u))]">

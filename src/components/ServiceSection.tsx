@@ -13,33 +13,33 @@ interface ServiceItem {
 
 const SERVICES: ServiceItem[] = [
   {
-    id: "office-architecture",
+    id: "hvac-systems",
     number: "01.",
-    title: "Office Architecture",
+    title: "HVAC & Climate Care",
     description:
-      "We create office spaces that go beyond functionality—every layout, detail, and flow is thoughtfully designed to reflect your company's identity, enhance productivity, and leave a lasting impression on clients and employees alike.",
-    tags: ["LuxuryOffice", "WorkspaceInnovation", "OfficeDesign", "SmartOffice"],
+      "Backed by JS Engineers, we design, install, and maintain chillers, AHUs, FCUs, VRF/VRV units, and SMACNA-compliant ducting—delivering silent indoor comfort and peak energy efficiency for homes and corporate offices.",
+    tags: ["Chillers&AHU", "VRFSystems", "DuctFabrication", "PreventiveCare"],
   },
   {
-    id: "interior-design",
+    id: "firefighting-safety",
     number: "02.",
-    title: "Interior Design",
+    title: "Firefighting & Safety",
     description:
-      "Bespoke interior material palettes, custom millwork, acoustic treatments, and curated lighting crafted to elevate everyday work experiences.",
-    tags: ["LuxuryOffice", "InteriorArchitecture", "BespokeFinishes", "Lighting"],
+      "Civil Defense approved and NFPA-compliant fire sprinklers, smoke detection, alarm networks, and hydrant suppression engineered to safeguard residents, employees, and commercial assets around the clock.",
+    tags: ["NFPAStandards", "SmokeDetection", "FireSprinklers", "24/7Safety"],
   },
   {
-    id: "workspace-planning",
-    number: "02.",
-    title: "Workspace Planning",
+    id: "plumbing-automation",
+    number: "03.",
+    title: "Plumbing & Automation",
     description:
-      "Data-informed spatial zoning that balances deep focus suites, collaborative studios, executive boardrooms, and seamless circulation.",
-    tags: ["SpatialStrategy", "FlexibleLayouts", "SmartOffice", "ModernWork"],
+      "Complete domestic and commercial plumbing networks, pump rooms, and smart Building Automation Systems (BAS), IoT monitoring, and CCTV security tailored for seamless home and office management.",
+    tags: ["SmartBAS", "PlumbingWorks", "CCTVSecurity", "Home&Office"],
   },
 ];
 
 export default function ServiceSection() {
-  const [openId, setOpenId] = useState<string | null>("office-architecture");
+  const [openId, setOpenId] = useState<string | null>("hvac-systems");
   const [selectedTag, setSelectedTag] = useState<string | null>(null);
 
   const sectionStyle = {
@@ -61,13 +61,13 @@ export default function ServiceSection() {
           </span>
 
           <h2 className="text-[28px] leading-[1.08] sm:text-[calc(35*var(--u))] sm:leading-[calc(36.5*var(--u))] font-light tracking-[-0.02em] text-[#231f20] sm:text-right sm:mr-[calc(4*var(--u))]">
-            Comprehensive solutions
+            Complete MEP &amp; care
             <br />
-            for premium office spaces,
+            solutions for homes and
             <br />
-            from concept to
+            workspaces, from survey
             <br />
-            completion.
+            to maintenance.
           </h2>
         </div>
 

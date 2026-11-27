@@ -14,10 +14,10 @@ const FOOTER_NAV = [
 ] as const;
 
 const FOOTER_SOCIAL = [
-  { label: "Instagram", href: "#instagram" },
-  { label: "LinkedIn", href: "#linkedin" },
-  { label: "Twitter", href: "#twitter" },
-  { label: "Facebook", href: "#facebook" },
+  { label: "WhatsApp", href: "https://wa.me/+923019364407" },
+  { label: "jsengineers.pk", href: "https://jsengineers.pk/" },
+  { label: "Karachi HQ", href: "/contact" },
+  { label: "Islamabad Office", href: "/contact" },
 ] as const;
 
 export default function CtaFooterSection() {
@@ -41,23 +41,23 @@ export default function CtaFooterSection() {
           <div className="relative mx-auto w-full px-5 py-12 sm:px-[calc(33*var(--u))] sm:py-0 sm:h-[calc(315*var(--u))] flex flex-col justify-center">
             <div className="relative z-10 sm:mt-[calc(12*var(--u))] sm:max-w-[calc(285*var(--u))]">
               <h2 className="text-3xl leading-[1.08] sm:text-[calc(37.5*var(--u))] sm:leading-[calc(39.5*var(--u))] font-normal tracking-[-0.02em] text-white">
-                Bring Your
+                Care For
                 <br />
-                Vision to Life
+                Every Space
               </h2>
 
               <p className="mt-4 sm:mt-[calc(16*var(--u))] text-xs leading-relaxed sm:text-[calc(9.5*var(--u))] sm:leading-[calc(12.8*var(--u))] font-light text-white/90 max-w-[260px] sm:max-w-[calc(216*var(--u))]">
-                Partner with ARCHI to create a workspace that inspires,
-                impresses, and reflects your brand&apos;s vision.
+                Partner with JS Home &amp; Office Care by JS Engineers for
+                reliable HVAC, firefighting, plumbing, and facility care.
               </p>
 
               <div className="mt-5 sm:mt-[calc(19*var(--u))]">
-                <a
-                  href="mailto:hello@archiof.com"
+                <Link
+                  href="/contact"
                   className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(17*var(--u))] rounded-full bg-white text-[#231f20] text-xs sm:text-[calc(9.5*var(--u))] font-medium leading-none shadow-sm transition-all duration-200 hover:bg-[#231f20] hover:text-white hover:scale-[1.02] active:scale-[0.98]"
                 >
-                  Start Your Project
-                </a>
+                  Request a Quote
+                </Link>
               </div>
             </div>
 
@@ -82,23 +82,23 @@ export default function CtaFooterSection() {
         <div className="mx-auto w-full px-5 pt-10 pb-8 sm:px-[calc(33*var(--u))] sm:pt-[calc(26*var(--u))] sm:pb-[calc(26*var(--u))]">
           {/* Top Email CTA Row */}
           <p className="text-xs sm:text-[calc(10*var(--u))] font-light text-white/88">
-            Ready to start your office project?
+            Need HVAC, MEP, or home &amp; office maintenance support?
           </p>
 
           <div className="mt-2 sm:mt-[calc(6*var(--u))] flex flex-wrap items-center justify-between gap-4">
             <a
-              href="mailto:hello@archiof.com"
-              className="text-4xl sm:text-[calc(61*var(--u))] font-light leading-none tracking-[-0.02em] text-[#0c9b49] transition-opacity duration-200 hover:opacity-85 break-all"
+              href="mailto:info@jsengineers.pk"
+              className="text-3xl sm:text-[calc(58*var(--u))] font-light leading-none tracking-[-0.02em] text-[#0c9b49] transition-opacity duration-200 hover:opacity-85 break-all"
             >
-              hello@archiof.com
+              info@jsengineers.pk
             </a>
 
-            <a
-              href="mailto:hello@archiof.com"
+            <Link
+              href="/contact"
               className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(17*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(9.5*var(--u))] font-medium leading-none transition-all duration-200 hover:brightness-110 hover:scale-[1.02] active:scale-[0.98] shrink-0"
             >
-              Lets Talk
-            </a>
+              Contact Us
+            </Link>
           </div>
 
           {/* Middle Info & Columns Row */}
@@ -106,13 +106,12 @@ export default function CtaFooterSection() {
             {/* Left Copyright + Description */}
             <div className="sm:max-w-[calc(265*var(--u))]">
               <p className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/88">
-                © 2025 ARCHI
+                © 2026 JS Home &amp; Office Care · Owned by JS Engineers
               </p>
 
               <p className="mt-4 sm:mt-[calc(14*var(--u))] text-sm leading-relaxed sm:text-[calc(11.8*var(--u))] sm:leading-[calc(15.5*var(--u))] font-light text-white/90">
-                Create a clean, modern, and premium footer that encourages
-                visitors to contact you, easily navigate your site, and connect
-                on social media.
+                Trusted HVAC, firefighting, plumbing, building automation, and
+                facility care across Karachi, Islamabad, and Lahore since 1999.
               </p>
             </div>
 
@@ -138,20 +137,33 @@ export default function CtaFooterSection() {
 
               <div>
                 <h3 className="text-sm sm:text-[calc(11.5*var(--u))] font-normal text-white">
-                  Social Media
+                  Connect
                 </h3>
                 <ul className="mt-3 sm:mt-[calc(11*var(--u))] space-y-2.5 sm:space-y-[calc(7.5*var(--u))]">
-                  {FOOTER_SOCIAL.map((item) => (
-                    <li key={item.label}>
-                      <a
-                        href={item.href}
-                        onClick={(e) => e.preventDefault()}
-                        className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/80 transition-colors hover:text-[#0c9b49]"
-                      >
-                        {item.label}
-                      </a>
-                    </li>
-                  ))}
+                  {FOOTER_SOCIAL.map((item) => {
+                    const isExternal = item.href.startsWith("http");
+                    return (
+                      <li key={item.label}>
+                        {isExternal ? (
+                          <a
+                            href={item.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/80 transition-colors hover:text-[#0c9b49]"
+                          >
+                            {item.label}
+                          </a>
+                        ) : (
+                          <Link
+                            href={item.href}
+                            className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/80 transition-colors hover:text-[#0c9b49]"
+                          >
+                            {item.label}
+                          </Link>
+                        )}
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             </div>
