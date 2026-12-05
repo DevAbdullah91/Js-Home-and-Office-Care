@@ -5,7 +5,7 @@ import { useState, type CSSProperties } from "react";
 import { JsEngineersLogo, JsMarkWatermark } from "./JsEngineersLogo";
 
 const SLIDES = [
-  "Complete residential and corporate MEP maintenance backed by JS Engineers' 25+ years in Pakistan.",
+  "Complete residential and corporate MEP maintenance backed by JS Interiors' 25+ years in Pakistan.",
   "Precision HVAC chillers, VRF, AHU, and ducting engineered for silent efficiency and comfort.",
   "NFPA-compliant firefighting, smoke detection, and plumbing upgrades across Karachi & Islamabad.",
   "Scheduled preventive maintenance contracts keeping homes, offices, and flagship outlets online 24/7.",
@@ -23,7 +23,7 @@ export default function OfficeShowcaseSection() {
       id="projects"
       aria-label="Premium Office Spaces"
       style={sectionStyle}
-      className="relative w-full bg-white text-[#231f20] select-none"
+      className="relative w-full bg-[#fef8f1] text-[#231f20] select-none"
     >
       <div className="mx-auto w-full px-5 pt-16 pb-10 sm:px-[calc(24*var(--u))] sm:pt-[calc(79*var(--u))] sm:pb-[calc(34*var(--u))]">
         {/* Top Row: Display Heading + Supporting Copy */}
@@ -37,7 +37,7 @@ export default function OfficeShowcaseSection() {
           </h2>
 
           <p className="text-[13px] leading-[1.35] sm:mt-[calc(28*var(--u))] sm:mr-[calc(7*var(--u))] sm:w-[calc(185*var(--u))] sm:text-[calc(10.5*var(--u))] sm:leading-[calc(13.8*var(--u))] font-light tracking-[-0.01em] text-[#231f20]/85">
-            JS Engineers keeps homes, corporate towers, and retail spaces running
+            JS Interiors keeps homes, corporate towers, and retail spaces running
             safely, efficiently, and comfortably year-round.
           </p>
         </div>
@@ -53,8 +53,8 @@ export default function OfficeShowcaseSection() {
             </h3>
             <div className="relative flex-1 w-full overflow-hidden rounded-lg sm:rounded-[calc(7*var(--u))]">
               <Image
-                src="/images/card-skyline.png"
-                alt="Skyline Tower Office modern glass high-rise building"
+                src="/images/card-skyline.jpg"
+                alt="Mid-rise residential apartment building with balconies"
                 fill
                 quality={100}
                 sizes="(max-width: 640px) 100vw, 25vw"
@@ -63,8 +63,8 @@ export default function OfficeShowcaseSection() {
             </div>
           </article>
 
-          {/* Card 2: JS Engineers Brand & Carousel Card */}
-          <article className="relative flex flex-col justify-between overflow-hidden rounded-xl sm:rounded-[calc(10*var(--u))] bg-gradient-to-br from-[#065f2b] via-[#087837] to-[#0c9b49] p-4 sm:p-[calc(12*var(--u))] h-[210px] sm:h-[calc(157*var(--u))] text-white transition-transform duration-300 hover:-translate-y-1">
+          {/* Card 2: JS Interiors Brand & Carousel Card */}
+          <article className="relative flex flex-col justify-between overflow-hidden rounded-xl sm:rounded-[calc(10*var(--u))] bg-gradient-to-br from-[#4a2a14] via-[#6e3d22] to-[#c49e55] p-4 sm:p-[calc(12*var(--u))] h-[210px] sm:h-[calc(157*var(--u))] text-white transition-transform duration-300 hover:-translate-y-1">
             {/* Oversized Top-Right Watermark */}
             <JsMarkWatermark className="pointer-events-none absolute -top-2 -right-2 w-28 h-20 sm:top-[calc(-6*var(--u))] sm:right-[calc(-8*var(--u))] sm:w-[calc(88*var(--u))] sm:h-[calc(56*var(--u))]" />
 
@@ -73,7 +73,7 @@ export default function OfficeShowcaseSection() {
               <JsEngineersLogo
                 variant="light"
                 showBoxBorder
-                className="h-5 sm:h-[calc(21*var(--u))]"
+                className="h-20 sm:h-[calc(80*var(--u))]"
               />
             </div>
 
@@ -110,8 +110,8 @@ export default function OfficeShowcaseSection() {
           {/* Card 3: Collaborative Office + Average Rating */}
           <article className="relative overflow-hidden rounded-xl sm:rounded-[calc(10*var(--u))] h-[340px] sm:h-[calc(260*var(--u))] transition-transform duration-300 hover:-translate-y-1">
             <Image
-              src="/images/card-workspace.png"
-              alt="Collaborative team meeting inside a bright loft workspace"
+              src="/images/card-workspace.jpg"
+              alt="Meeting table inside a bright regular office"
               fill
               quality={100}
               sizes="(max-width: 640px) 100vw, 25vw"
@@ -122,7 +122,7 @@ export default function OfficeShowcaseSection() {
             <a
               href="#details"
               onClick={(e) => e.preventDefault()}
-              className="absolute top-3 right-3 sm:top-[calc(9*var(--u))] sm:right-[calc(9*var(--u))] z-10 inline-flex items-center justify-center h-7 px-4 sm:h-[calc(20*var(--u))] sm:px-[calc(11*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(8*var(--u))] font-medium leading-none shadow-sm transition-all duration-200 hover:brightness-110 hover:scale-[1.03]"
+              className="absolute top-3 right-3 sm:top-[calc(9*var(--u))] sm:right-[calc(9*var(--u))] z-10 inline-flex items-center justify-center h-7 px-4 sm:h-[calc(20*var(--u))] sm:px-[calc(11*var(--u))] rounded-full bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white text-xs sm:text-[calc(8*var(--u))] font-medium leading-none shadow-sm transition-all duration-200 hover:brightness-110 hover:scale-[1.03]"
             >
               View Details
             </a>
@@ -140,7 +140,7 @@ export default function OfficeShowcaseSection() {
 
               <a
                 href="#testimonials"
-                className="inline-flex items-center justify-center w-full h-6 sm:h-[calc(17*var(--u))] rounded-full border border-[#087837]/50 text-[10px] sm:text-[calc(6.8*var(--u))] font-medium leading-none text-[#087837] transition-colors duration-200 hover:bg-[#087837] hover:text-white hover:border-[#087837]"
+                className="inline-flex items-center justify-center w-full h-6 sm:h-[calc(17*var(--u))] rounded-full border border-[#6e3d22]/50 text-[10px] sm:text-[calc(6.8*var(--u))] font-medium leading-none text-[#6e3d22] transition-colors duration-200 hover:bg-[#6e3d22] hover:text-white hover:border-[#6e3d22]"
               >
                 See all
               </a>
@@ -154,8 +154,8 @@ export default function OfficeShowcaseSection() {
             </h3>
             <div className="relative w-full flex-1 overflow-hidden rounded-lg sm:rounded-[calc(7*var(--u))]">
               <Image
-                src="/images/card-about.png"
-                alt="JS Engineers commercial workspace and MEP systems team"
+                src="/images/card-about.jpg"
+                alt="Regular office workspace maintained by JS Interiors"
                 fill
                 quality={100}
                 sizes="(max-width: 640px) 100vw, 25vw"
@@ -163,7 +163,7 @@ export default function OfficeShowcaseSection() {
               />
             </div>
             <p className="px-1 pt-3 pb-2 sm:px-[calc(4*var(--u))] sm:pt-[calc(10*var(--u))] sm:pb-[calc(6*var(--u))] text-[11px] sm:text-[calc(7.5*var(--u))] sm:leading-[calc(10*var(--u))] font-light text-white/90">
-              Owned by JS Engineers—1,000+ MEP, HVAC, and facility care projects
+              JS Interiors — 1,000+ MEP, HVAC, and facility care projects
               completed across Pakistan since 1999.
             </p>
           </article>

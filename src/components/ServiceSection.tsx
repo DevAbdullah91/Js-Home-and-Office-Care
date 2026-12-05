@@ -17,7 +17,7 @@ const SERVICES: ServiceItem[] = [
     number: "01.",
     title: "HVAC & Climate Care",
     description:
-      "Backed by JS Engineers, we design, install, and maintain chillers, AHUs, FCUs, VRF/VRV units, and SMACNA-compliant ducting—delivering silent indoor comfort and peak energy efficiency for homes and corporate offices.",
+      "Backed by JS Interiors, we design, install, and maintain chillers, AHUs, FCUs, VRF/VRV units, and SMACNA-compliant ducting—delivering silent indoor comfort and peak energy efficiency for homes and corporate offices.",
     tags: ["Chillers&AHU", "VRFSystems", "DuctFabrication", "PreventiveCare"],
   },
   {
@@ -51,12 +51,12 @@ export default function ServiceSection() {
       id="services"
       aria-label="Services"
       style={sectionStyle}
-      className="relative w-full bg-white text-[#231f20] select-none"
+      className="relative w-full bg-[#fef8f1] text-[#231f20] select-none"
     >
       <div className="mx-auto w-full px-5 py-12 sm:px-[calc(24*var(--u))] sm:pt-[calc(24*var(--u))] sm:pb-[calc(74*var(--u))]">
         {/* Top Row: Eyebrow + Right-Aligned Statement */}
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-start">
-          <span className="text-xs sm:text-[calc(11*var(--u))] font-medium leading-none tracking-[-0.01em] text-[#087837]">
+          <span className="text-xs sm:text-[calc(11*var(--u))] font-medium leading-none tracking-[-0.01em] text-[#6e3d22]">
             Service
           </span>
 
@@ -83,7 +83,7 @@ export default function ServiceSection() {
                 <div
                   key={item.id}
                   className={
-                    !isLast ? "border-b border-[#eaeaea]" : undefined
+                    !isLast ? "border-b border-[#ede5d8]" : undefined
                   }
                 >
                   <button
@@ -96,20 +96,20 @@ export default function ServiceSection() {
                       idx === 0
                         ? "pt-[calc(4*var(--u))] pb-3 sm:pb-[calc(16*var(--u))]"
                         : "py-6 sm:pt-[calc(31*var(--u))] sm:pb-[calc(29*var(--u))]"
-                    } ${isOpen ? "border-b border-[#eaeaea]" : ""}`}
+                    } ${isOpen ? "border-b border-[#ede5d8]" : ""}`}
                   >
                     <div className="flex items-baseline gap-4 sm:gap-[calc(26*var(--u))]">
-                      <span className="text-xs sm:text-[calc(11.5*var(--u))] font-medium text-[#087837] w-5 sm:w-[calc(20*var(--u))] shrink-0">
+                      <span className="text-xs sm:text-[calc(11.5*var(--u))] font-medium text-[#6e3d22] w-5 sm:w-[calc(20*var(--u))] shrink-0">
                         {item.number}
                       </span>
-                      <span className="text-xl sm:text-[calc(22.5*var(--u))] font-light leading-tight tracking-[-0.015em] text-[#231f20] group-hover:text-[#087837] transition-colors">
+                      <span className="text-xl sm:text-[calc(22.5*var(--u))] font-light leading-tight tracking-[-0.015em] text-[#231f20] group-hover:text-[#6e3d22] transition-colors">
                         {item.title}
                       </span>
                     </div>
 
                     <span
                       aria-hidden="true"
-                      className="text-base sm:text-[calc(15*var(--u))] font-light text-[#087837] pr-1 sm:pr-[calc(4*var(--u))] leading-none"
+                      className="text-base sm:text-[calc(15*var(--u))] font-light text-[#6e3d22] pr-1 sm:pr-[calc(4*var(--u))] leading-none"
                     >
                       {isOpen ? "−" : "+"}
                     </span>
@@ -118,7 +118,7 @@ export default function ServiceSection() {
                   {/* Accordion Body */}
                   {isOpen && (
                     <div className="pt-5 pb-5 sm:pt-[calc(28*var(--u))] sm:pb-[calc(24*var(--u))]">
-                      <p className="text-xs leading-relaxed sm:text-[calc(10.5*var(--u))] sm:leading-[calc(13.8*var(--u))] font-light tracking-[-0.005em] text-[#5c5c5c]">
+                      <p className="text-xs leading-relaxed sm:text-[calc(10.5*var(--u))] sm:leading-[calc(13.8*var(--u))] font-light tracking-[-0.005em] text-[#5c5348]">
                         {item.description}
                       </p>
 
@@ -136,8 +136,8 @@ export default function ServiceSection() {
                               }
                               className={`inline-flex items-center justify-center h-6 px-3 sm:h-[calc(22*var(--u))] sm:px-[calc(12*var(--u))] rounded-full text-[10px] sm:text-[calc(8.8*var(--u))] font-light leading-none border transition-colors cursor-pointer ${
                                 isSelected
-                                  ? "border-[#087837] bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white"
-                                  : "border-[#cfcfcf] bg-transparent text-[#231f20]/70 hover:border-[#0c9b49] hover:text-[#087837]"
+                                  ? "border-[#6e3d22] bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white"
+                                  : "border-[#cfc5b4] bg-transparent text-[#231f20]/70 hover:border-[#c49e55] hover:text-[#6e3d22]"
                               }`}
                             >
                               {tag}
@@ -155,8 +155,8 @@ export default function ServiceSection() {
           {/* Right Office Studio Image */}
           <div className="relative w-full h-[380px] sm:w-[calc(318*var(--u))] sm:h-[calc(376*var(--u))] sm:mr-[calc(7*var(--u))] overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] shrink-0">
             <Image
-              src="/images/service-office.png"
-              alt="Bright open-concept architectural studio office with high skylight ceilings and art wall"
+              src="/images/service-office.jpg"
+              alt="Bright open-plan office lounge with casual seating"
               fill
               quality={100}
               sizes="(max-width: 640px) 100vw, 40vw"

@@ -29,8 +29,8 @@ const DISCIPLINES = [
       "Airflow balancing & preventive AMC servicing",
       "Energy-efficient retrofits & troubleshooting",
     ],
-    image: "/images/service-office.png",
-    alt: "Climate-controlled architectural commercial office space",
+    image: "/images/service-office.jpg",
+    alt: "Bright regular office lounge with seating and natural light",
   },
   {
     id: "firefighting",
@@ -47,8 +47,8 @@ const DISCIPLINES = [
       "Fire pump room installation & pressure testing",
       "Clean-agent suppression for server & IT rooms",
     ],
-    image: "/images/card-skyline.png",
-    alt: "High-rise building protected by integrated firefighting systems",
+    image: "/images/card-skyline.jpg",
+    alt: "Apartment building protected by integrated firefighting systems",
   },
   {
     id: "plumbing",
@@ -58,20 +58,20 @@ const DISCIPLINES = [
     turnaround: "Full Supply, Fit & Test",
     standard: "ASTM / ASME Engineering Standards",
     overview:
-      "JS Engineers delivers heavy-duty plumbing, MS/SS/PPR/copper pipe spools, pump stations, steam lines, and compressed-air utilities for homes and commercial facilities.",
+      "JS Interiors delivers heavy-duty plumbing, MS/SS/PPR/copper pipe spools, pump stations, steam lines, and compressed-air utilities for homes and commercial facilities.",
     scope: [
       "Domestic hot/cold water & sanitary drainage",
       "MS, SS, PPR & copper pipeline fabrication",
       "Booster pumps, RO & utility water systems",
       "Leak detection, valve replacement & maintenance",
     ],
-    image: "/images/workspace-card-2.png",
+    image: "/images/workspace-card-2.jpg",
     alt: "Modern interior supported by concealed MEP and plumbing networks",
   },
   {
     id: "automation",
     num: "04",
-    name: "Building Automation & Office Care",
+    name: "Building Automation & Space Care",
     tagline: "Smart BAS, IoT monitoring, CCTV & dedicated home/office upkeep.",
     turnaround: "Scheduled & On-Demand",
     standard: "ISO-Aligned Facility Protocol",
@@ -80,21 +80,21 @@ const DISCIPLINES = [
     scope: [
       "Building Automation Systems (BAS) & IoT sensors",
       "IP CCTV cameras & biometric access control",
-      "Preventive Home & Office Care checklists",
+      "Preventive space-care checklists",
       "Dedicated response teams in Karachi & Islamabad",
     ],
-    image: "/images/workspace-card-3.png",
-    alt: "Modern workspace integrated with lighting, security, and smart controls",
+    image: "/images/workspace-card-3.jpg",
+    alt: "Office lounge integrated with lighting, security, and smart controls",
   },
 ] as const;
 
 const ENGAGEMENT_MODELS = [
   {
     tier: "Residential",
-    title: "JS Home Care",
+    title: "Home Care",
     timeline: "On-Demand / Plan",
     summary:
-      "Complete household HVAC, electrical, plumbing, smoke detector, and CCTV care delivered by JS Engineers' trained technicians.",
+      "Complete household HVAC, electrical, plumbing, smoke detector, and CCTV care delivered by JS Interiors' trained technicians.",
     features: [
       "AC, VRF & inverter servicing & gas checks",
       "Plumbing, pump & water tank maintenance",
@@ -142,8 +142,8 @@ const SECTORS = [
 
 const FAQS = [
   {
-    q: "What is JS Home & Office Care by JS Engineers?",
-    a: "JS Home & Office Care is our dedicated residential and workplace division, bringing 25+ years of JS Engineers' industrial HVAC, firefighting, plumbing, and automation expertise directly to homeowners and corporate offices.",
+    q: "What is JS Interiors?",
+    a: "JS Interiors brings 25+ years of industrial HVAC, firefighting, plumbing, and automation expertise directly to homeowners and corporate offices.",
   },
   {
     q: "Do you offer maintenance contracts for chillers, AHU, VRF & FCU systems?",
@@ -155,7 +155,7 @@ const FAQS = [
   },
   {
     q: "Which cities in Pakistan do your teams cover?",
-    a: "With our Head Office in Karachi and Regional Office in Islamabad, JS Engineers serves residential and commercial clients across Karachi, Islamabad, Rawalpindi, Lahore, Multan, and nationwide project sites.",
+    a: "With our Head Office in Karachi and Regional Office in Islamabad, JS Interiors serves residential and commercial clients across Karachi, Islamabad, Rawalpindi, Lahore, Multan, and nationwide project sites.",
   },
 ] as const;
 
@@ -175,16 +175,16 @@ export default function ServicesPageContent() {
   return (
     <main
       style={pageStyle}
-      className="min-h-screen w-full bg-white text-[#231f20] select-none"
+      className="min-h-screen w-full bg-[#fef8f1] text-[#231f20] select-none"
     >
       {/* 1. Services Hero Banner */}
       <section
-        aria-label="JS Engineers Services"
+        aria-label="JS Interiors Services"
         className="relative w-full min-h-[540px] sm:h-[calc(520*var(--u))] overflow-hidden bg-[#231f20]"
       >
         <Image
-          src="/images/card-skyline.png"
-          alt="JS Engineers commercial high-rise architecture"
+          src="/images/card-skyline.jpg"
+          alt="Mid-rise apartment building maintained by JS Interiors"
           fill
           priority
           quality={100}
@@ -193,7 +193,7 @@ export default function ServicesPageContent() {
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#231f20]/95 via-[#231f20]/75 to-[#087837]/65"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#231f20]/95 via-[#231f20]/75 to-[#6e3d22]/65"
         />
 
         <div className="relative z-10 mx-auto flex h-full w-full flex-col justify-between px-5 pb-12 sm:px-[calc(24*var(--u))] sm:pb-[calc(46*var(--u))]">
@@ -201,8 +201,8 @@ export default function ServicesPageContent() {
 
           <div className="mt-10 flex flex-col justify-between gap-8 sm:mt-0 sm:flex-row sm:items-end">
             <div className="sm:max-w-[calc(490*var(--u))] animate-hero-fade-up">
-              <span className="inline-flex items-center text-xs sm:text-[calc(10.5*var(--u))] font-medium tracking-[0.04em] uppercase text-[#0c9b49]">
-                JS Home &amp; Office Care · Services
+              <span className="inline-flex items-center text-xs sm:text-[calc(10.5*var(--u))] font-medium tracking-[0.04em] uppercase text-[#c49e55]">
+                JS Interiors · Services
               </span>
               <h1 className="mt-3 sm:mt-[calc(10*var(--u))] text-[38px] leading-[1.06] sm:text-[calc(56*var(--u))] sm:leading-[calc(60*var(--u))] font-light tracking-[-0.02em] text-white">
                 Precision HVAC.
@@ -212,13 +212,13 @@ export default function ServicesPageContent() {
               <div className="mt-5 sm:mt-[calc(20*var(--u))] flex flex-wrap items-center gap-3 sm:gap-[calc(10*var(--u))]">
                 <a
                   href="#disciplines"
-                  className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(10*var(--u))] font-medium leading-none shadow-sm transition-all duration-200 hover:brightness-110 hover:scale-[1.02]"
+                  className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white text-xs sm:text-[calc(10*var(--u))] font-medium leading-none shadow-sm transition-all duration-200 hover:brightness-110 hover:scale-[1.02]"
                 >
                   Explore Services
                 </a>
                 <a
                   href="/contact"
-                  className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full border border-white/45 bg-white/[0.04] text-white text-xs sm:text-[calc(10*var(--u))] font-light leading-none backdrop-blur-[2px] transition-all duration-200 hover:border-[#0c9b49] hover:bg-[#087837]/40"
+                  className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full border border-white/45 bg-white/[0.04] text-white text-xs sm:text-[calc(10*var(--u))] font-light leading-none backdrop-blur-[2px] transition-all duration-200 hover:border-[#c49e55] hover:bg-[#6e3d22]/40"
                 >
                   Request a Quote
                 </a>
@@ -230,7 +230,7 @@ export default function ServicesPageContent() {
               style={{ animationDelay: "80ms" }}
             >
               <p className="text-[13px] leading-[1.45] sm:text-[calc(11.5*var(--u))] sm:leading-[calc(16*var(--u))] font-light text-white/90">
-                Owned by JS Engineers—providing HVAC, firefighting, plumbing,
+                JS Interiors — providing HVAC, firefighting, plumbing,
                 building automation, and preventive home &amp; office care
                 across Pakistan.
               </p>
@@ -249,8 +249,8 @@ export default function ServicesPageContent() {
                       }}
                       className={`inline-flex items-center justify-center h-6 px-3 sm:h-[calc(21*var(--u))] sm:px-[calc(10*var(--u))] rounded-full text-[10px] sm:text-[calc(8.8*var(--u))] font-light leading-none border transition-all cursor-pointer focus-visible:outline-none ${
                         isSelected
-                          ? "border-[#0c9b49] bg-[#087837]/70 text-white"
-                          : "border-white/30 bg-white/[0.04] text-white/85 hover:border-[#0c9b49]"
+                          ? "border-[#c49e55] bg-[#6e3d22]/70 text-white"
+                          : "border-white/30 bg-white/[0.04] text-white/85 hover:border-[#c49e55]"
                       }`}
                     >
                       {tag}
@@ -267,11 +267,11 @@ export default function ServicesPageContent() {
       <section
         id="disciplines"
         aria-label="Core Engineering Disciplines"
-        className="w-full bg-white px-5 py-14 sm:px-[calc(24*var(--u))] sm:py-[calc(64*var(--u))]"
+        className="w-full bg-[#fef8f1] px-5 py-14 sm:px-[calc(24*var(--u))] sm:py-[calc(64*var(--u))]"
       >
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#087837]">
+            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#6e3d22]">
               Core Disciplines
             </p>
             <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[28px] leading-[1.08] sm:text-[calc(35*var(--u))] sm:leading-[calc(37*var(--u))] font-light tracking-[-0.02em] text-[#231f20] sm:max-w-[calc(440*var(--u))]">
@@ -295,16 +295,16 @@ export default function ServicesPageContent() {
                   key={item.id}
                   type="button"
                   onClick={() => setActiveDisciplineId(item.id)}
-                  className={`group flex flex-col justify-between text-left rounded-xl sm:rounded-[calc(11*var(--u))] p-4 sm:p-[calc(16*var(--u))] border transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c9b49]/60 ${
+                  className={`group flex flex-col justify-between text-left rounded-xl sm:rounded-[calc(11*var(--u))] p-4 sm:p-[calc(16*var(--u))] border transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c49e55]/60 ${
                     isSelected
-                      ? "border-[#087837] bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white shadow-sm"
-                      : "border-[#e6e8e6] bg-[#fafbfa] text-[#231f20] hover:border-[#0c9b49]/60 hover:bg-[#f4f7f4]"
+                      ? "border-[#6e3d22] bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white shadow-sm"
+                      : "border-[#e8dfd2] bg-[#fdf8f1] text-[#231f20] hover:border-[#c49e55]/60 hover:bg-[#fef8f1]"
                   }`}
                 >
                   <div className="flex items-center justify-between w-full">
                     <span
                       className={`text-xs sm:text-[calc(10.5*var(--u))] font-medium ${
-                        isSelected ? "text-white/85" : "text-[#087837]"
+                        isSelected ? "text-white/85" : "text-[#6e3d22]"
                       }`}
                     >
                       {item.num}
@@ -324,7 +324,7 @@ export default function ServicesPageContent() {
                     </h3>
                     <p
                       className={`mt-1 sm:mt-[calc(3*var(--u))] text-xs sm:text-[calc(9.5*var(--u))] font-light ${
-                        isSelected ? "text-white/88" : "text-[#5c5c5c]"
+                        isSelected ? "text-white/88" : "text-[#5c5348]"
                       }`}
                     >
                       {item.tagline}
@@ -362,7 +362,7 @@ export default function ServicesPageContent() {
                   <h3 className="text-xl sm:text-[calc(21*var(--u))] font-light tracking-[-0.015em] text-white">
                     {activeDiscipline.name}
                   </h3>
-                  <span className="text-xs sm:text-[calc(9.5*var(--u))] font-medium text-[#6ee7a0]">
+                  <span className="text-xs sm:text-[calc(9.5*var(--u))] font-medium text-[#e8d5a3]">
                     {activeDiscipline.turnaround}
                   </span>
                 </div>
@@ -377,7 +377,7 @@ export default function ServicesPageContent() {
                       key={point}
                       className="flex items-start gap-2 sm:gap-[calc(6*var(--u))] rounded-lg sm:rounded-[calc(7*var(--u))] bg-white/[0.04] px-3 py-2 sm:px-[calc(10*var(--u))] sm:py-[calc(7*var(--u))] text-[11px] sm:text-[calc(9*var(--u))] font-light text-white/90"
                     >
-                      <span className="text-[#0c9b49] font-medium">✓</span>
+                      <span className="text-[#c49e55] font-medium">✓</span>
                       <span>{point}</span>
                     </div>
                   ))}
@@ -390,7 +390,7 @@ export default function ServicesPageContent() {
                 </span>
                 <a
                   href="#contact"
-                  className="inline-flex items-center justify-center h-8 px-4 sm:h-[calc(24*var(--u))] sm:px-[calc(14*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(9*var(--u))] font-medium transition-all hover:brightness-110"
+                  className="inline-flex items-center justify-center h-8 px-4 sm:h-[calc(24*var(--u))] sm:px-[calc(14*var(--u))] rounded-full bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white text-xs sm:text-[calc(9*var(--u))] font-medium transition-all hover:brightness-110"
                 >
                   Request Scope
                 </a>
@@ -403,11 +403,11 @@ export default function ServicesPageContent() {
       {/* 3. Specialized Capabilities Bento Grid */}
       <section
         aria-label="Specialized Capabilities"
-        className="w-full bg-[#f7f8f7] px-5 py-14 sm:px-[calc(24*var(--u))] sm:py-[calc(58*var(--u))]"
+        className="w-full bg-[#fbf6ee] px-5 py-14 sm:px-[calc(24*var(--u))] sm:py-[calc(58*var(--u))]"
       >
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#087837]">
+            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#6e3d22]">
               Technical Edge
             </p>
             <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[28px] leading-[1.08] sm:text-[calc(34*var(--u))] sm:leading-[calc(36*var(--u))] font-light tracking-[-0.02em] text-[#231f20]">
@@ -421,7 +421,7 @@ export default function ServicesPageContent() {
           <article className="sm:col-span-7 relative overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] bg-[#231f20] p-6 sm:p-[calc(24*var(--u))] min-h-[200px] sm:min-h-[calc(195*var(--u))] text-white flex flex-col justify-between">
             <JsMarkWatermark className="pointer-events-none absolute -bottom-4 -right-4 w-32 h-32 sm:w-[calc(110*var(--u))] sm:h-[calc(110*var(--u))] text-white/[0.05]" />
             <div className="flex items-center justify-between">
-              <span className="text-xs sm:text-[calc(10*var(--u))] font-medium text-[#0c9b49]">
+              <span className="text-xs sm:text-[calc(10*var(--u))] font-medium text-[#c49e55]">
                 01 / SMART BAS &amp; IOT
               </span>
               <span className="text-xl sm:text-[calc(22*var(--u))] font-light text-white/90">
@@ -440,7 +440,7 @@ export default function ServicesPageContent() {
           </article>
 
           {/* Green Gradient Card: Energy */}
-          <article className="sm:col-span-5 relative overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] bg-gradient-to-br from-[#065f2b] via-[#087837] to-[#0c9b49] p-6 sm:p-[calc(24*var(--u))] min-h-[200px] sm:min-h-[calc(195*var(--u))] text-white flex flex-col justify-between">
+          <article className="sm:col-span-5 relative overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] bg-gradient-to-br from-[#4a2a14] via-[#6e3d22] to-[#c49e55] p-6 sm:p-[calc(24*var(--u))] min-h-[200px] sm:min-h-[calc(195*var(--u))] text-white flex flex-col justify-between">
             <div className="flex items-center justify-between">
               <span className="text-xs sm:text-[calc(10*var(--u))] font-medium text-white/80">
                 02 / SUSTAINABILITY
@@ -448,7 +448,7 @@ export default function ServicesPageContent() {
               <JsEngineersLogo
                 variant="light"
                 showBoxBorder
-                className="h-6 w-auto sm:h-[calc(22*var(--u))]"
+                className="h-20 w-auto sm:h-[calc(80*var(--u))]"
               />
             </div>
             <div className="mt-6 sm:mt-[calc(20*var(--u))]">
@@ -465,9 +465,9 @@ export default function ServicesPageContent() {
           </article>
 
           {/* Light Card: Life Safety */}
-          <article className="sm:col-span-5 rounded-xl sm:rounded-[calc(12*var(--u))] border border-[#e3e7e3] bg-white p-6 sm:p-[calc(24*var(--u))] min-h-[190px] sm:min-h-[calc(185*var(--u))] flex flex-col justify-between">
+          <article className="sm:col-span-5 rounded-xl sm:rounded-[calc(12*var(--u))] border border-[#e5dccf] bg-white p-6 sm:p-[calc(24*var(--u))] min-h-[190px] sm:min-h-[calc(185*var(--u))] flex flex-col justify-between">
             <div className="flex items-center justify-between">
-              <span className="text-xs sm:text-[calc(10*var(--u))] font-medium text-[#087837]">
+              <span className="text-xs sm:text-[calc(10*var(--u))] font-medium text-[#6e3d22]">
                 03 / COMPLIANCE
               </span>
               <span className="text-xl sm:text-[calc(20*var(--u))] font-light text-[#231f20]">
@@ -478,7 +478,7 @@ export default function ServicesPageContent() {
               <h3 className="text-lg sm:text-[calc(17*var(--u))] font-light text-[#231f20]">
                 Civil Defense &amp; Sterile HVAC
               </h3>
-              <p className="mt-1.5 sm:mt-[calc(6*var(--u))] text-xs sm:text-[calc(10*var(--u))] sm:leading-[calc(14*var(--u))] font-light text-[#5c5c5c]">
+              <p className="mt-1.5 sm:mt-[calc(6*var(--u))] text-xs sm:text-[calc(10*var(--u))] sm:leading-[calc(14*var(--u))] font-light text-[#5c5348]">
                 Trusted by pharma leaders and commercial towers for cleanroom
                 airflow and code-certified fire safety systems.
               </p>
@@ -488,8 +488,8 @@ export default function ServicesPageContent() {
           {/* Wide Photo Card: Nationwide Delivery */}
           <article className="sm:col-span-7 relative overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] min-h-[190px] sm:min-h-[calc(185*var(--u))] flex flex-col justify-end p-6 sm:p-[calc(24*var(--u))] text-white">
             <Image
-              src="/images/workspace-card-1.png"
-              alt="Completed commercial office maintained by JS Engineers"
+              src="/images/workspace-card-1.jpg"
+              alt="Completed office interior maintained by JS Interiors"
               fill
               loading="eager"
               quality={100}
@@ -501,14 +501,14 @@ export default function ServicesPageContent() {
               className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#231f20]/90 via-[#231f20]/45 to-transparent"
             />
             <div className="relative z-10 sm:max-w-[calc(380*var(--u))]">
-              <span className="text-xs sm:text-[calc(9.5*var(--u))] font-medium text-[#6ee7a0]">
+              <span className="text-xs sm:text-[calc(9.5*var(--u))] font-medium text-[#e8d5a3]">
                 04 / NATIONWIDE PRESENCE
               </span>
               <h3 className="mt-1 sm:mt-[calc(4*var(--u))] text-xl sm:text-[calc(19*var(--u))] font-light text-white">
                 1,000+ Projects Delivered Across Pakistan
               </h3>
               <p className="mt-1.5 sm:mt-[calc(5*var(--u))] text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/85">
-                Backed by 25+ years of JS Engineers field expertise in Karachi,
+                Backed by 25+ years of JS Interiors field expertise in Karachi,
                 Islamabad, and Lahore.
               </p>
             </div>
@@ -519,10 +519,10 @@ export default function ServicesPageContent() {
       {/* 4. Engagement Models (3-Column Package Cards) */}
       <section
         aria-label="Engagement Models"
-        className="w-full bg-white px-5 py-14 sm:px-[calc(24*var(--u))] sm:py-[calc(60*var(--u))]"
+        className="w-full bg-[#fef8f1] px-5 py-14 sm:px-[calc(24*var(--u))] sm:py-[calc(60*var(--u))]"
       >
         <div className="mx-auto text-center sm:max-w-[calc(520*var(--u))]">
-          <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#087837]">
+          <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#6e3d22]">
             Engagement Models
           </p>
           <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[28px] leading-[1.08] sm:text-[calc(34*var(--u))] sm:leading-[calc(36*var(--u))] font-light tracking-[-0.02em] text-[#231f20]">
@@ -539,10 +539,10 @@ export default function ServicesPageContent() {
                 key={model.title}
                 className={`flex flex-col justify-between rounded-xl sm:rounded-[calc(12*var(--u))] p-6 sm:p-[calc(22*var(--u))] transition-transform duration-300 hover:-translate-y-1 ${
                   isGreen
-                    ? "bg-gradient-to-br from-[#065f2b] via-[#087837] to-[#0c9b49] text-white shadow-md"
+                    ? "bg-gradient-to-br from-[#4a2a14] via-[#6e3d22] to-[#c49e55] text-white shadow-md"
                     : isDark
                     ? "bg-[#231f20] text-white"
-                    : "bg-[#fafbfa] border border-[#e6e8e6] text-[#231f20]"
+                    : "bg-[#fdf8f1] border border-[#e8dfd2] text-[#231f20]"
                 }`}
               >
                 <div>
@@ -552,15 +552,15 @@ export default function ServicesPageContent() {
                         isGreen
                           ? "bg-white text-[#231f20]"
                           : isDark
-                          ? "bg-[#0c9b49]/25 text-[#6ee7a0]"
-                          : "bg-[#087837]/10 text-[#087837]"
+                          ? "bg-[#c49e55]/25 text-[#e8d5a3]"
+                          : "bg-[#6e3d22]/10 text-[#6e3d22]"
                       }`}
                     >
                       {model.tier}
                     </span>
                     <span
                       className={`text-[11px] sm:text-[calc(9*var(--u))] font-light ${
-                        isGreen || isDark ? "text-white/75" : "text-[#5c5c5c]"
+                        isGreen || isDark ? "text-white/75" : "text-[#5c5348]"
                       }`}
                     >
                       {model.timeline}
@@ -572,7 +572,7 @@ export default function ServicesPageContent() {
                   </h3>
                   <p
                     className={`mt-2 sm:mt-[calc(8*var(--u))] text-xs sm:text-[calc(9.8*var(--u))] sm:leading-[calc(13.8*var(--u))] font-light ${
-                      isGreen || isDark ? "text-white/85" : "text-[#5c5c5c]"
+                      isGreen || isDark ? "text-white/85" : "text-[#5c5348]"
                     }`}
                   >
                     {model.summary}
@@ -592,7 +592,7 @@ export default function ServicesPageContent() {
                           className={
                             isGreen
                               ? "text-white font-medium"
-                              : "text-[#0c9b49] font-medium"
+                              : "text-[#c49e55] font-medium"
                           }
                         >
                           ✓
@@ -609,8 +609,8 @@ export default function ServicesPageContent() {
                     isGreen
                       ? "bg-white text-[#231f20] hover:bg-[#231f20] hover:text-white"
                       : isDark
-                      ? "bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white hover:brightness-110"
-                      : "border border-[#087837] text-[#087837] hover:bg-[#087837] hover:text-white"
+                      ? "bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white hover:brightness-110"
+                      : "border border-[#6e3d22] text-[#6e3d22] hover:bg-[#6e3d22] hover:text-white"
                   }`}
                 >
                   Select {model.title}
@@ -624,11 +624,11 @@ export default function ServicesPageContent() {
       {/* 5. Sectors & Engineering FAQ */}
       <section
         aria-label="Sectors and Frequently Asked Questions"
-        className="w-full bg-white px-5 pt-4 pb-10 sm:px-[calc(24*var(--u))] sm:pt-[calc(12*var(--u))] sm:pb-[calc(28*var(--u))]"
+        className="w-full bg-[#fef8f1] px-5 pt-4 pb-10 sm:px-[calc(24*var(--u))] sm:pt-[calc(12*var(--u))] sm:pb-[calc(28*var(--u))]"
       >
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-[0.85fr_1.15fr] sm:gap-[calc(28*var(--u))] items-start border-t border-[#eaeaea] pt-10 sm:pt-[calc(44*var(--u))]">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-[0.85fr_1.15fr] sm:gap-[calc(28*var(--u))] items-start border-t border-[#ede5d8] pt-10 sm:pt-[calc(44*var(--u))]">
           <div>
-            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#087837]">
+            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#6e3d22]">
               Sectors & FAQ
             </p>
             <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[26px] leading-[1.1] sm:text-[calc(30*var(--u))] sm:leading-[calc(33*var(--u))] font-light tracking-[-0.02em] text-[#231f20]">
@@ -639,7 +639,7 @@ export default function ServicesPageContent() {
               {SECTORS.map((sec) => (
                 <span
                   key={sec}
-                  className="inline-flex items-center rounded-full border border-[#dce1dc] bg-[#f7f8f7] px-3 py-1 sm:px-[calc(10*var(--u))] sm:py-[calc(4*var(--u))] text-[11px] sm:text-[calc(8.8*var(--u))] font-light text-[#231f20]/80"
+                  className="inline-flex items-center rounded-full border border-[#ddd3c4] bg-[#fbf6ee] px-3 py-1 sm:px-[calc(10*var(--u))] sm:py-[calc(4*var(--u))] text-[11px] sm:text-[calc(8.8*var(--u))] font-light text-[#231f20]/80"
                 >
                   {sec}
                 </span>
@@ -647,7 +647,7 @@ export default function ServicesPageContent() {
             </div>
           </div>
 
-          <div className="divide-y divide-[#eaeaea]">
+          <div className="divide-y divide-[#ede5d8]">
             {FAQS.map((item, idx) => {
               const isOpen = openFaq === idx;
               return (
@@ -660,18 +660,18 @@ export default function ServicesPageContent() {
                     }
                     className="flex w-full items-center justify-between gap-4 py-4 sm:py-[calc(16*var(--u))] text-left cursor-pointer focus-visible:outline-none group"
                   >
-                    <span className="text-sm sm:text-[calc(13*var(--u))] font-normal text-[#231f20] group-hover:text-[#087837] transition-colors">
+                    <span className="text-sm sm:text-[calc(13*var(--u))] font-normal text-[#231f20] group-hover:text-[#6e3d22] transition-colors">
                       {item.q}
                     </span>
                     <span
                       aria-hidden="true"
-                      className="text-base sm:text-[calc(15*var(--u))] font-light text-[#087837] shrink-0"
+                      className="text-base sm:text-[calc(15*var(--u))] font-light text-[#6e3d22] shrink-0"
                     >
                       {isOpen ? "−" : "+"}
                     </span>
                   </button>
                   {isOpen && (
-                    <p className="pb-4 sm:pb-[calc(16*var(--u))] text-xs sm:text-[calc(10.2*var(--u))] sm:leading-[calc(14.5*var(--u))] font-light text-[#5c5c5c]">
+                    <p className="pb-4 sm:pb-[calc(16*var(--u))] text-xs sm:text-[calc(10.2*var(--u))] sm:leading-[calc(14.5*var(--u))] font-light text-[#5c5348]">
                       {item.a}
                     </p>
                   )}

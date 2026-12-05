@@ -31,9 +31,9 @@ const PILLARS = [
   },
   {
     number: "03",
-    title: "Home & Office Care",
+    title: "Space Care",
     description:
-      "Owned by JS Engineers—delivering fast preventive maintenance, repair, and installation across Karachi, Islamabad, and Lahore since 1999.",
+      "JS Interiors — delivering fast preventive maintenance, repair, and installation across Karachi, Islamabad, and Lahore since 1999.",
     tone: "light" as const,
   },
 ];
@@ -55,8 +55,8 @@ const PROCESS_STEPS = [
       "Transparent scope & preventive timeline",
     ],
     tags: ["SiteSurvey", "LoadAudit", "FireCheck", "FacilityCare"],
-    image: "/images/workspace-card-1.png",
-    alt: "Open-plan corporate workplace surveyed for HVAC and MEP systems",
+    image: "/images/workspace-card-1.jpg",
+    alt: "Open-plan office surveyed for HVAC and MEP systems",
   },
   {
     id: "engineering",
@@ -74,8 +74,8 @@ const PROCESS_STEPS = [
       "Energy-saving BAS & IoT controls plan",
     ],
     tags: ["ASHRAE", "SMACNA", "FireDesign", "BASControls"],
-    image: "/images/card-skyline.png",
-    alt: "High-rise commercial building served by engineered MEP and HVAC systems",
+    image: "/images/card-skyline.jpg",
+    alt: "Family home served by engineered MEP and HVAC systems",
   },
   {
     id: "execution",
@@ -93,8 +93,8 @@ const PROCESS_STEPS = [
       "Strict occupational HSE compliance",
     ],
     tags: ["SiteExecution", "Ductwork", "PipeFabrication", "SafetyFirst"],
-    image: "/images/workspace-card-2.png",
-    alt: "Corporate office interior equipped with linear lighting and climate systems",
+    image: "/images/workspace-card-2.jpg",
+    alt: "Office interior equipped with lighting and climate systems",
   },
   {
     id: "handover",
@@ -112,8 +112,8 @@ const PROCESS_STEPS = [
       "Rapid emergency response in major cities",
     ],
     tags: ["Commissioning", "PreventiveAMC", "HomeCare", "OfficeCare"],
-    image: "/images/card-about.png",
-    alt: "Active modern office backed by continuous JS Home and Office Care",
+    image: "/images/card-about.jpg",
+    alt: "Active office backed by continuous JS Interiors care",
   },
 ] as const;
 
@@ -122,19 +122,19 @@ const TEAM_MEMBERS = [
     name: "Abdul Jabbar",
     role: "Chief Executive Officer (CEO)",
     bio: "15+ years leading HVAC, Firefighting, and Building Automation solutions across Pakistan with a focus on reliability.",
-    image: "/images/workspace-card-2.png",
+    image: "/images/workspace-card-2.jpg",
   },
   {
     name: "Engr. Muhammad Tabish",
     role: "Chief Engineering Officer",
     bio: "20+ years directing Mechanical, HVAC, Electrical, and Plumbing projects with uncompromising safety and efficiency.",
-    image: "/images/card-about.png",
+    image: "/images/card-about.jpg",
   },
   {
     name: "Hussain Patni",
     role: "Director of Operations & Projects",
     bio: "Leads planning, field coordination, and on-time MEP delivery from mobilization through preventive maintenance.",
-    image: "/images/workspace-card-3.png",
+    image: "/images/workspace-card-3.jpg",
   },
 ];
 
@@ -155,15 +155,15 @@ export default function AboutPageContent() {
   } as CSSProperties;
 
   return (
-    <main style={pageStyle} className="min-h-screen w-full bg-white text-[#231f20] select-none">
+    <main style={pageStyle} className="min-h-screen w-full bg-[#fef8f1] text-[#231f20] select-none">
       {/* 1. About Hero Banner */}
       <section
-        aria-label="About JS Engineers"
+        aria-label="About JS Interiors"
         className="relative w-full min-h-[540px] sm:h-[calc(520*var(--u))] overflow-hidden bg-[#231f20]"
       >
         <Image
-          src="/images/workspace-card-1.png"
-          alt="JS Engineers modern architectural office interior"
+          src="/images/workspace-card-1.jpg"
+          alt="Simple office meeting room with natural light"
           fill
           priority
           quality={100}
@@ -172,7 +172,7 @@ export default function AboutPageContent() {
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#231f20]/90 via-[#231f20]/70 to-[#087837]/65"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#231f20]/90 via-[#231f20]/70 to-[#6e3d22]/65"
         />
 
         <div className="relative z-10 mx-auto flex h-full w-full flex-col justify-between px-5 pb-12 sm:px-[calc(24*var(--u))] sm:pb-[calc(46*var(--u))]">
@@ -180,8 +180,8 @@ export default function AboutPageContent() {
 
           <div className="mt-10 flex flex-col justify-between gap-8 sm:mt-0 sm:flex-row sm:items-end">
             <div className="sm:max-w-[calc(470*var(--u))] animate-hero-fade-up">
-              <span className="inline-flex items-center gap-2 text-xs sm:text-[calc(10.5*var(--u))] font-medium tracking-[0.04em] uppercase text-[#0c9b49]">
-                About JS Home &amp; Office Care
+              <span className="inline-flex items-center gap-2 text-xs sm:text-[calc(10.5*var(--u))] font-medium tracking-[0.04em] uppercase text-[#c49e55]">
+                About JS Interiors
               </span>
               <h1 className="mt-3 sm:mt-[calc(10*var(--u))] text-[40px] leading-[1.06] sm:text-[calc(58*var(--u))] sm:leading-[calc(62*var(--u))] font-light tracking-[-0.02em] text-white">
                 Engineered Care
@@ -191,13 +191,13 @@ export default function AboutPageContent() {
               <div className="mt-5 sm:mt-[calc(20*var(--u))] flex flex-wrap items-center gap-3 sm:gap-[calc(10*var(--u))]">
                 <Link
                   href="/contact"
-                  className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(10*var(--u))] font-medium leading-none shadow-sm transition-all duration-200 hover:brightness-110 hover:scale-[1.02]"
+                  className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white text-xs sm:text-[calc(10*var(--u))] font-medium leading-none shadow-sm transition-all duration-200 hover:brightness-110 hover:scale-[1.02]"
                 >
                   Book a Site Visit
                 </Link>
                 <Link
                   href="/services"
-                  className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full border border-white/45 bg-white/[0.04] text-white text-xs sm:text-[calc(10*var(--u))] font-light leading-none backdrop-blur-[2px] transition-all duration-200 hover:border-[#0c9b49] hover:bg-[#087837]/40"
+                  className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(18*var(--u))] rounded-full border border-white/45 bg-white/[0.04] text-white text-xs sm:text-[calc(10*var(--u))] font-light leading-none backdrop-blur-[2px] transition-all duration-200 hover:border-[#c49e55] hover:bg-[#6e3d22]/40"
                 >
                   Explore Services
                 </Link>
@@ -209,7 +209,7 @@ export default function AboutPageContent() {
               style={{ animationDelay: "80ms" }}
             >
               <p className="text-[13px] leading-[1.45] sm:text-[calc(11.5*var(--u))] sm:leading-[calc(16*var(--u))] font-light text-white/90">
-                Established in Karachi in 1999, JS Engineers brings 25+ years of
+                Established in Karachi in 1999, JS Interiors brings 25+ years of
                 HVAC, firefighting, plumbing, and smart MEP expertise to every
                 home and office we care for.
               </p>
@@ -226,8 +226,8 @@ export default function AboutPageContent() {
                       }
                       className={`inline-flex items-center justify-center h-6 px-3 sm:h-[calc(21*var(--u))] sm:px-[calc(10*var(--u))] rounded-full text-[10px] sm:text-[calc(8.8*var(--u))] font-light leading-none border transition-all cursor-pointer ${
                         isSelected
-                          ? "border-[#0c9b49] bg-[#087837]/70 text-white"
-                          : "border-white/30 bg-white/[0.04] text-white/85 hover:border-[#0c9b49]"
+                          ? "border-[#c49e55] bg-[#6e3d22]/70 text-white"
+                          : "border-white/30 bg-white/[0.04] text-white/85 hover:border-[#c49e55]"
                       }`}
                     >
                       {tag}
@@ -243,14 +243,14 @@ export default function AboutPageContent() {
       {/* 2. Studio Story & Key Metrics */}
       <section
         aria-label="Our Story and Impact"
-        className="w-full bg-white px-5 py-14 sm:px-[calc(28*var(--u))] sm:pt-[calc(64*var(--u))] sm:pb-[calc(54*var(--u))]"
+        className="w-full bg-[#fef8f1] px-5 py-14 sm:px-[calc(28*var(--u))] sm:pt-[calc(64*var(--u))] sm:pb-[calc(54*var(--u))]"
       >
         <h2 className="mx-auto text-center text-[24px] leading-[1.18] sm:text-[calc(31.5*var(--u))] sm:leading-[calc(36.5*var(--u))] font-light tracking-[-0.02em] sm:max-w-[calc(680*var(--u))]">
           <span className="text-[#231f20]">
             From a trusted Karachi MEP contractor to Pakistan&apos;s premier
             facility care partner.{" "}
           </span>
-          <span className="text-[#7b827b]">
+          <span className="text-[#78705f]">
             With 1,000+ completed installations across Karachi, Islamabad, and
             Lahore, our 200+ team keeps critical systems running smoothly.
           </span>
@@ -258,8 +258,8 @@ export default function AboutPageContent() {
 
         <div className="relative mt-8 sm:mt-[calc(40*var(--u))] w-full h-[220px] sm:h-[calc(380*var(--u))] overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))]">
           <Image
-            src="/images/experience-office.png"
-            alt="JS Engineers studio team collaborating across open planning boards"
+            src="/images/experience-office.jpg"
+            alt="JS Interiors team collaborating in a regular office"
             fill
             quality={100}
             sizes="100vw"
@@ -268,7 +268,7 @@ export default function AboutPageContent() {
         </div>
 
         <div className="mt-6 sm:mt-[calc(18*var(--u))]">
-          <p className="text-xs sm:text-[calc(11*var(--u))] font-medium leading-none text-[#087837]">
+          <p className="text-xs sm:text-[calc(11*var(--u))] font-medium leading-none text-[#6e3d22]">
             Built on Measurable Standards
           </p>
 
@@ -284,7 +284,7 @@ export default function AboutPageContent() {
               >
                 <span className="text-4xl sm:text-[calc(50*var(--u))] font-light leading-none tracking-[-0.025em] text-[#231f20]">
                   {m.num}
-                  <span className="text-[#0c9b49]">{m.suffix}</span>
+                  <span className="text-[#c49e55]">{m.suffix}</span>
                 </span>
                 <span className="mt-2.5 sm:mt-[calc(12*var(--u))] text-xs sm:text-[calc(10.5*var(--u))] font-light leading-none text-[#231f20]/85">
                   {m.label}
@@ -298,11 +298,11 @@ export default function AboutPageContent() {
       {/* 3. Core Engineering & Architectural Pillars */}
       <section
         aria-label="Core Pillars"
-        className="w-full bg-white px-5 py-10 sm:px-[calc(24*var(--u))] sm:py-[calc(42*var(--u))]"
+        className="w-full bg-[#fef8f1] px-5 py-10 sm:px-[calc(24*var(--u))] sm:py-[calc(42*var(--u))]"
       >
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#087837]">
+            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#6e3d22]">
               Our Philosophy
             </p>
             <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[28px] leading-[1.08] sm:text-[calc(34*var(--u))] sm:leading-[calc(36*var(--u))] font-light tracking-[-0.02em] text-[#231f20] sm:max-w-[calc(420*var(--u))]">
@@ -322,14 +322,14 @@ export default function AboutPageContent() {
               return (
                 <article
                   key={pillar.number}
-                  className="relative flex flex-col justify-between overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] bg-gradient-to-br from-[#065f2b] via-[#087837] to-[#0c9b49] p-6 sm:p-[calc(22*var(--u))] min-h-[220px] sm:min-h-[calc(210*var(--u))] text-white transition-transform duration-300 hover:-translate-y-1"
+                  className="relative flex flex-col justify-between overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] bg-gradient-to-br from-[#4a2a14] via-[#6e3d22] to-[#c49e55] p-6 sm:p-[calc(22*var(--u))] min-h-[220px] sm:min-h-[calc(210*var(--u))] text-white transition-transform duration-300 hover:-translate-y-1"
                 >
                   <JsMarkWatermark className="pointer-events-none absolute -top-2 -right-2 w-28 h-28 sm:top-[calc(-8*var(--u))] sm:right-[calc(-8*var(--u))] sm:w-[calc(92*var(--u))] sm:h-[calc(92*var(--u))] text-white/[0.14]" />
                   <div className="relative z-10 flex items-center gap-3 sm:gap-[calc(10*var(--u))]">
                     <JsEngineersLogo
                       variant="light"
                       showBoxBorder
-                      className="h-6 w-auto sm:h-[calc(24*var(--u))]"
+                      className="h-20 w-auto sm:h-[calc(80*var(--u))]"
                     />
                     <span className="text-xs sm:text-[calc(11*var(--u))] font-medium text-white/80">
                       {pillar.number}
@@ -354,12 +354,12 @@ export default function AboutPageContent() {
                 className={`flex flex-col justify-between rounded-xl sm:rounded-[calc(12*var(--u))] p-6 sm:p-[calc(22*var(--u))] min-h-[220px] sm:min-h-[calc(210*var(--u))] transition-transform duration-300 hover:-translate-y-1 ${
                   isDark
                     ? "bg-[#231f20] text-white"
-                    : "bg-[#f4f6f4] border border-[#e3e7e3] text-[#231f20]"
+                    : "bg-[#fef8f1] border border-[#e5dccf] text-[#231f20]"
                 }`}
               >
                 <span
                   className={`text-xs sm:text-[calc(11*var(--u))] font-medium ${
-                    isDark ? "text-[#0c9b49]" : "text-[#087837]"
+                    isDark ? "text-[#c49e55]" : "text-[#6e3d22]"
                   }`}
                 >
                   {pillar.number}
@@ -386,12 +386,12 @@ export default function AboutPageContent() {
       <section
         id="approach"
         aria-label="Our Engineering Process"
-        className="w-full bg-white px-5 py-12 sm:px-[calc(24*var(--u))] sm:py-[calc(56*var(--u))]"
+        className="w-full bg-[#fef8f1] px-5 py-12 sm:px-[calc(24*var(--u))] sm:py-[calc(56*var(--u))]"
       >
         {/* Header Row */}
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <span className="text-xs sm:text-[calc(11*var(--u))] font-medium leading-none text-[#087837]">
+            <span className="text-xs sm:text-[calc(11*var(--u))] font-medium leading-none text-[#6e3d22]">
               Our Approach
             </span>
             <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[28px] leading-[1.08] sm:text-[calc(34*var(--u))] sm:leading-[calc(36*var(--u))] font-light tracking-[-0.02em] text-[#231f20] sm:max-w-[calc(440*var(--u))]">
@@ -420,32 +420,32 @@ export default function AboutPageContent() {
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActiveStepIdx(idx)}
-                className={`group text-left rounded-xl sm:rounded-[calc(10*var(--u))] p-3.5 sm:p-[calc(14*var(--u))] border transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0c9b49]/60 ${
+                className={`group text-left rounded-xl sm:rounded-[calc(10*var(--u))] p-3.5 sm:p-[calc(14*var(--u))] border transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c49e55]/60 ${
                   isActive
-                    ? "border-[#087837] bg-[#f4f7f4] shadow-sm"
-                    : "border-[#e6e8e6] bg-white hover:border-[#0c9b49]/60 hover:bg-[#f9fbf9]"
+                    ? "border-[#6e3d22] bg-[#fef8f1] shadow-sm"
+                    : "border-[#e8dfd2] bg-white hover:border-[#c49e55]/60 hover:bg-[#fef9f2]"
                 }`}
               >
                 {/* Top Progress Bar */}
                 <div
                   className={`h-[2px] w-full rounded-full transition-all duration-300 ${
                     isActive
-                      ? "bg-gradient-to-r from-[#087837] to-[#0c9b49]"
-                      : "bg-[#e3e7e3] group-hover:bg-[#0c9b49]/40"
+                      ? "bg-gradient-to-r from-[#6e3d22] to-[#c49e55]"
+                      : "bg-[#e5dccf] group-hover:bg-[#c49e55]/40"
                   }`}
                 />
 
                 <div className="mt-3 sm:mt-[calc(11*var(--u))] flex items-center justify-between">
                   <span
                     className={`text-xs sm:text-[calc(10.5*var(--u))] font-medium ${
-                      isActive ? "text-[#087837]" : "text-[#231f20]/50"
+                      isActive ? "text-[#6e3d22]" : "text-[#231f20]/50"
                     }`}
                   >
                     {step.number}
                   </span>
                   <span
                     className={`h-1.5 w-1.5 sm:h-[calc(5*var(--u))] sm:w-[calc(5*var(--u))] rounded-full transition-colors ${
-                      isActive ? "bg-[#0c9b49]" : "bg-transparent"
+                      isActive ? "bg-[#c49e55]" : "bg-transparent"
                     }`}
                   />
                 </div>
@@ -470,7 +470,7 @@ export default function AboutPageContent() {
 
             <div className="relative z-10">
               <div className="flex items-center justify-between gap-3">
-                <span className="inline-flex items-center rounded-full border border-[#0c9b49]/50 bg-[#087837]/25 px-3 py-1 sm:px-[calc(10*var(--u))] sm:py-[calc(4*var(--u))] text-[10px] sm:text-[calc(8.5*var(--u))] font-medium text-[#6ee7a0]">
+                <span className="inline-flex items-center rounded-full border border-[#c49e55]/50 bg-[#6e3d22]/25 px-3 py-1 sm:px-[calc(10*var(--u))] sm:py-[calc(4*var(--u))] text-[10px] sm:text-[calc(8.5*var(--u))] font-medium text-[#e8d5a3]">
                   {activeStep.timeline}
                 </span>
 
@@ -485,7 +485,7 @@ export default function AboutPageContent() {
                           PROCESS_STEPS.length
                       )
                     }
-                    className="inline-flex items-center justify-center w-7 h-7 sm:w-[calc(24*var(--u))] sm:h-[calc(24*var(--u))] rounded-full border border-white/20 text-white/80 hover:border-[#0c9b49] hover:text-white transition-colors cursor-pointer focus-visible:outline-none"
+                    className="inline-flex items-center justify-center w-7 h-7 sm:w-[calc(24*var(--u))] sm:h-[calc(24*var(--u))] rounded-full border border-white/20 text-white/80 hover:border-[#c49e55] hover:text-white transition-colors cursor-pointer focus-visible:outline-none"
                   >
                     <svg
                       viewBox="0 0 16 16"
@@ -510,7 +510,7 @@ export default function AboutPageContent() {
                         (prev) => (prev + 1) % PROCESS_STEPS.length
                       )
                     }
-                    className="inline-flex items-center justify-center w-7 h-7 sm:w-[calc(24*var(--u))] sm:h-[calc(24*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white hover:brightness-110 transition-all cursor-pointer focus-visible:outline-none"
+                    className="inline-flex items-center justify-center w-7 h-7 sm:w-[calc(24*var(--u))] sm:h-[calc(24*var(--u))] rounded-full bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white hover:brightness-110 transition-all cursor-pointer focus-visible:outline-none"
                   >
                     <svg
                       viewBox="0 0 16 16"
@@ -545,7 +545,7 @@ export default function AboutPageContent() {
                     key={item}
                     className="flex items-center gap-2 sm:gap-[calc(8*var(--u))] text-xs sm:text-[calc(10*var(--u))] font-light text-white/90"
                   >
-                    <span className="inline-flex items-center justify-center w-4 h-4 sm:w-[calc(13*var(--u))] sm:h-[calc(13*var(--u))] rounded-full bg-[#0c9b49]/25 text-[#6ee7a0] text-[9px] sm:text-[calc(7.5*var(--u))] shrink-0">
+                    <span className="inline-flex items-center justify-center w-4 h-4 sm:w-[calc(13*var(--u))] sm:h-[calc(13*var(--u))] rounded-full bg-[#c49e55]/25 text-[#e8d5a3] text-[9px] sm:text-[calc(7.5*var(--u))] shrink-0">
                       ✓
                     </span>
                     {item}
@@ -585,7 +585,7 @@ export default function AboutPageContent() {
 
             {/* Floating White Metric Pill Card */}
             <div className="absolute bottom-3 left-3 sm:bottom-[calc(12*var(--u))] sm:left-[calc(12*var(--u))] z-10 rounded-lg sm:rounded-[calc(9*var(--u))] bg-white px-4 py-3 sm:px-[calc(14*var(--u))] sm:py-[calc(11*var(--u))] shadow-md">
-              <p className="text-[10px] sm:text-[calc(8*var(--u))] font-medium uppercase tracking-[0.04em] text-[#087837]">
+              <p className="text-[10px] sm:text-[calc(8*var(--u))] font-medium uppercase tracking-[0.04em] text-[#6e3d22]">
                 {activeStep.metricLabel}
               </p>
               <p className="mt-1 sm:mt-[calc(3*var(--u))] text-2xl sm:text-[calc(24*var(--u))] font-light leading-none tracking-[-0.02em] text-[#231f20]">
@@ -599,15 +599,15 @@ export default function AboutPageContent() {
       {/* 5. Leadership Team */}
       <section
         aria-label="Leadership Team"
-        className="w-full bg-white px-5 pt-8 pb-6 sm:px-[calc(24*var(--u))] sm:pt-[calc(24*var(--u))] sm:pb-[calc(20*var(--u))]"
+        className="w-full bg-[#fef8f1] px-5 pt-8 pb-6 sm:px-[calc(24*var(--u))] sm:pt-[calc(24*var(--u))] sm:pb-[calc(20*var(--u))]"
       >
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#087837]">
+            <p className="text-xs sm:text-[calc(11*var(--u))] font-medium text-[#6e3d22]">
               Leadership
             </p>
             <h2 className="mt-2 sm:mt-[calc(8*var(--u))] text-[28px] leading-[1.08] sm:text-[calc(34*var(--u))] sm:leading-[calc(36*var(--u))] font-light tracking-[-0.02em] text-[#231f20]">
-              The leadership driving JS Engineers.
+              The leadership driving JS Interiors.
             </h2>
           </div>
 
@@ -621,7 +621,7 @@ export default function AboutPageContent() {
           {TEAM_MEMBERS.map((member) => (
             <article
               key={member.name}
-              className="group overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] border border-[#e6e8e6] bg-white transition-transform duration-300 hover:-translate-y-1"
+              className="group overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] border border-[#e8dfd2] bg-white transition-transform duration-300 hover:-translate-y-1"
             >
               <div className="relative h-[220px] sm:h-[calc(190*var(--u))] w-full overflow-hidden bg-[#231f20]">
                 <Image
@@ -638,10 +638,10 @@ export default function AboutPageContent() {
                 <h3 className="text-base sm:text-[calc(14*var(--u))] font-normal text-[#231f20]">
                   {member.name}
                 </h3>
-                <p className="mt-0.5 sm:mt-[calc(3*var(--u))] text-xs sm:text-[calc(9.5*var(--u))] font-medium text-[#087837]">
+                <p className="mt-0.5 sm:mt-[calc(3*var(--u))] text-xs sm:text-[calc(9.5*var(--u))] font-medium text-[#6e3d22]">
                   {member.role}
                 </p>
-                <p className="mt-2 sm:mt-[calc(8*var(--u))] text-xs sm:text-[calc(9.5*var(--u))] sm:leading-[calc(13*var(--u))] font-light text-[#5c5c5c]">
+                <p className="mt-2 sm:mt-[calc(8*var(--u))] text-xs sm:text-[calc(9.5*var(--u))] sm:leading-[calc(13*var(--u))] font-light text-[#5c5348]">
                   {member.bio}
                 </p>
               </div>

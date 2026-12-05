@@ -9,19 +9,16 @@ interface JsEngineersLogoProps {
 }
 
 /**
- * Renders the exact J.S. Engineers horizontal logo (1001x182).
- * Uses the unmodified original logo on light surfaces and a white-ink wordmark
- * variant (preserving the exact #0c9b49 [J.S.] box) on dark/colored surfaces.
+ * Renders the JS Interiors logo (no_bg.png, 1312x1199, transparent).
+ * Single full-color mark — used as-is on light and dark surfaces.
  */
 export function JsEngineersLogo({
   variant = "dark",
   showBoxBorder = false,
   className = "",
 }: JsEngineersLogoProps) {
-  const src =
-    variant === "light"
-      ? "/images/js-engineers-logo-light.png"
-      : "/images/js-engineers-logo.png";
+  void variant;
+  const src = "/images/no_bg.png";
 
   return (
     <span
@@ -33,9 +30,9 @@ export function JsEngineersLogo({
     >
       <Image
         src={src}
-        alt="J.S. Engineers"
-        width={1001}
-        height={182}
+        alt="JS Interiors"
+        width={1312}
+        height={1199}
         priority
         quality={100}
         className={`w-auto object-contain ${className}`}
@@ -45,16 +42,16 @@ export function JsEngineersLogo({
 }
 
 /**
- * Watermark [J.S.] mark for subtle card backgrounds.
+ * Watermark mark for subtle card backgrounds.
  */
 export function JsMarkWatermark({ className = "" }: { className?: string }) {
   return (
     <Image
-      src="/images/js-mark-white.png"
+      src="/images/no_bg.png"
       alt=""
       aria-hidden="true"
-      width={275}
-      height={175}
+      width={1312}
+      height={1199}
       className={`object-contain opacity-[0.12] ${className}`}
     />
   );

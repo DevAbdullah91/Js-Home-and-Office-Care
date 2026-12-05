@@ -15,7 +15,7 @@ const FOOTER_NAV = [
 
 const FOOTER_SOCIAL = [
   { label: "WhatsApp", href: "https://wa.me/+923019364407" },
-  { label: "jsengineers.pk", href: "https://jsengineers.pk/" },
+  { label: "jsinterior.pk", href: "https://www.jsinterior.pk/" },
   { label: "Karachi HQ", href: "/contact" },
   { label: "Islamabad Office", href: "/contact" },
 ] as const;
@@ -30,13 +30,13 @@ export default function CtaFooterSection() {
   };
 
   return (
-    <div id="contact" style={sectionStyle} className="w-full bg-white select-none">
+    <div id="contact" style={sectionStyle} className="w-full bg-[#fef8f1] select-none">
       {/* Top White Spacer allowing Building Roofline to Protrude */}
       <div className="pt-8 sm:pt-[calc(54*var(--u))]">
         {/* Brand Green Gradient CTA Banner */}
         <section
           aria-label="Start your project"
-          className="relative w-full bg-gradient-to-br from-[#087837] to-[#0c9b49] text-white"
+          className="relative w-full bg-gradient-to-br from-[#6e3d22] to-[#c49e55] text-white"
         >
           <div className="relative mx-auto w-full px-5 py-12 sm:px-[calc(33*var(--u))] sm:py-0 sm:h-[calc(315*var(--u))] flex flex-col justify-center">
             <div className="relative z-10 sm:mt-[calc(12*var(--u))] sm:max-w-[calc(285*var(--u))]">
@@ -47,7 +47,7 @@ export default function CtaFooterSection() {
               </h2>
 
               <p className="mt-4 sm:mt-[calc(16*var(--u))] text-xs leading-relaxed sm:text-[calc(9.5*var(--u))] sm:leading-[calc(12.8*var(--u))] font-light text-white/90 max-w-[260px] sm:max-w-[calc(216*var(--u))]">
-                Partner with JS Home &amp; Office Care by JS Engineers for
+                Partner with JS Interiors for
                 reliable HVAC, firefighting, plumbing, and facility care.
               </p>
 
@@ -64,8 +64,8 @@ export default function CtaFooterSection() {
             {/* Right Cutout Architectural Building (Protruding above Banner Top) */}
             <div className="relative mt-8 h-[240px] w-full sm:mt-0 sm:absolute sm:bottom-0 sm:right-[calc(18*var(--u))] sm:w-[calc(442*var(--u))] sm:h-[calc(338*var(--u))] pointer-events-none">
               <Image
-                src="/images/cta-building.png"
-                alt="Modern curved JS Engineers building facade"
+                src="/images/cta-building.jpg"
+                alt="Well-kept family home exterior maintained by JS Interiors"
                 fill
                 loading="eager"
                 quality={100}
@@ -87,15 +87,15 @@ export default function CtaFooterSection() {
 
           <div className="mt-2 sm:mt-[calc(6*var(--u))] flex flex-wrap items-center justify-between gap-4">
             <a
-              href="mailto:info@jsengineers.pk"
-              className="text-3xl sm:text-[calc(58*var(--u))] font-light leading-none tracking-[-0.02em] text-[#0c9b49] transition-opacity duration-200 hover:opacity-85 break-all"
+              href="mailto:info@jsinterior.pk"
+              className="text-3xl sm:text-[calc(58*var(--u))] font-light leading-none tracking-[-0.02em] text-[#c49e55] transition-opacity duration-200 hover:opacity-85 break-all"
             >
-              info@jsengineers.pk
+              info@jsinterior.pk
             </a>
 
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(17*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(9.5*var(--u))] font-medium leading-none transition-all duration-200 hover:brightness-110 hover:scale-[1.02] active:scale-[0.98] shrink-0"
+              className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(27*var(--u))] sm:px-[calc(17*var(--u))] rounded-full bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white text-xs sm:text-[calc(9.5*var(--u))] font-medium leading-none transition-all duration-200 hover:brightness-110 hover:scale-[1.02] active:scale-[0.98] shrink-0"
             >
               Contact Us
             </Link>
@@ -106,7 +106,7 @@ export default function CtaFooterSection() {
             {/* Left Copyright + Description */}
             <div className="sm:max-w-[calc(265*var(--u))]">
               <p className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/88">
-                © 2026 JS Home &amp; Office Care · Owned by JS Engineers
+                © 2026 JS Interiors
               </p>
 
               <p className="mt-4 sm:mt-[calc(14*var(--u))] text-sm leading-relaxed sm:text-[calc(11.8*var(--u))] sm:leading-[calc(15.5*var(--u))] font-light text-white/90">
@@ -126,7 +126,7 @@ export default function CtaFooterSection() {
                     <li key={item.label}>
                       <Link
                         href={item.href}
-                        className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/80 transition-colors hover:text-[#0c9b49]"
+                        className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/80 transition-colors hover:text-[#c49e55]"
                       >
                         {item.label}
                       </Link>
@@ -149,14 +149,14 @@ export default function CtaFooterSection() {
                             href={item.href}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/80 transition-colors hover:text-[#0c9b49]"
+                            className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/80 transition-colors hover:text-[#c49e55]"
                           >
                             {item.label}
                           </a>
                         ) : (
                           <Link
                             href={item.href}
-                            className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/80 transition-colors hover:text-[#0c9b49]"
+                            className="text-xs sm:text-[calc(9.5*var(--u))] font-light text-white/80 transition-colors hover:text-[#c49e55]"
                           >
                             {item.label}
                           </Link>
@@ -177,7 +177,7 @@ export default function CtaFooterSection() {
             >
               <JsEngineersLogo
                 variant="light"
-                className="h-9 sm:h-[calc(38*var(--u))]"
+                className="h-24 sm:h-[calc(100*var(--u))]"
               />
             </Link>
 
@@ -185,7 +185,7 @@ export default function CtaFooterSection() {
               type="button"
               onClick={scrollToTop}
               aria-label="Scroll to top"
-              className="inline-flex items-center justify-center w-10 h-10 sm:w-[calc(36*var(--u))] sm:h-[calc(36*var(--u))] rounded-full border border-[#0c9b49]/50 text-[#0c9b49] transition-all duration-200 hover:border-[#0c9b49] hover:bg-gradient-to-r hover:from-[#087837] hover:to-[#0c9b49] hover:text-white hover:-translate-y-0.5 cursor-pointer"
+              className="inline-flex items-center justify-center w-10 h-10 sm:w-[calc(36*var(--u))] sm:h-[calc(36*var(--u))] rounded-full border border-[#c49e55]/50 text-[#c49e55] transition-all duration-200 hover:border-[#c49e55] hover:bg-gradient-to-r hover:from-[#6e3d22] hover:to-[#c49e55] hover:text-white hover:-translate-y-0.5 cursor-pointer"
             >
               <svg
                 viewBox="0 0 16 16"

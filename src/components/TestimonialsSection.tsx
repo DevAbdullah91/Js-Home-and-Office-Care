@@ -18,7 +18,7 @@ const TESTIMONIALS: Testimonial[] = [
     id: "getz-pharma",
     rating: "4.9",
     quote: [
-      '"JS Engineers delivered our',
+      '"JS Interiors delivered our',
       "sterile HVAC and firefighting",
       "systems with remarkable",
       'precision and reliability."',
@@ -106,14 +106,14 @@ export default function TestimonialsSection() {
       id="testimonials"
       aria-label="What Our Clients Say"
       style={sectionStyle}
-      className="relative w-full bg-white text-[#231f20] select-none"
+      className="relative w-full bg-[#fef8f1] text-[#231f20] select-none"
     >
       <div className="mx-auto w-full px-5 py-14 sm:px-[calc(28*var(--u))] sm:pt-[calc(76*var(--u))] sm:pb-[calc(82*var(--u))]">
         {/* Top Split: Rating + Controls on Left, Quote + Author on Right */}
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-[calc(265*var(--u))_1fr] sm:gap-0 items-start">
           {/* Left Column */}
           <div>
-            <p className="text-xs sm:text-[calc(11.5*var(--u))] font-medium leading-none text-[#087837]">
+            <p className="text-xs sm:text-[calc(11.5*var(--u))] font-medium leading-none text-[#6e3d22]">
               What Our Clients Say
             </p>
 
@@ -122,7 +122,7 @@ export default function TestimonialsSection() {
                 type="button"
                 onClick={handlePrev}
                 aria-label="Previous testimonial"
-                className="inline-flex items-center justify-center w-7 h-7 sm:w-[calc(24*var(--u))] sm:h-[calc(24*var(--u))] text-[#231f20] hover:text-[#087837] transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center w-7 h-7 sm:w-[calc(24*var(--u))] sm:h-[calc(24*var(--u))] text-[#231f20] hover:text-[#6e3d22] transition-colors cursor-pointer"
               >
                 <ArrowIcon direction="left" />
               </button>
@@ -131,7 +131,7 @@ export default function TestimonialsSection() {
                 type="button"
                 onClick={handleNext}
                 aria-label="Next testimonial"
-                className="inline-flex items-center justify-center w-8 h-8 sm:w-[calc(29*var(--u))] sm:h-[calc(29*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white hover:brightness-110 transition-all cursor-pointer"
+                className="inline-flex items-center justify-center w-8 h-8 sm:w-[calc(29*var(--u))] sm:h-[calc(29*var(--u))] rounded-full bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white hover:brightness-110 transition-all cursor-pointer"
               >
                 <ArrowIcon direction="right" />
               </button>
@@ -162,7 +162,7 @@ export default function TestimonialsSection() {
 
             <div className="mt-8 sm:mt-[calc(26*var(--u))] flex flex-wrap items-center justify-between gap-4 sm:pr-[calc(16*var(--u))]">
               <div className="flex items-center gap-3 sm:gap-[calc(14*var(--u))]">
-                <div className="relative w-12 h-12 sm:w-[calc(46*var(--u))] sm:h-[calc(46*var(--u))] rounded-full overflow-hidden shrink-0 bg-[#eaeaea]">
+                <div className="relative w-12 h-12 sm:w-[calc(46*var(--u))] sm:h-[calc(46*var(--u))] rounded-full overflow-hidden shrink-0 bg-[#ede5d8]">
                   <Image
                     src={current.avatar}
                     alt={current.author}

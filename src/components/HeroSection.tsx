@@ -22,19 +22,29 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      aria-label="JS Engineers Hero"
+      aria-label="JS Interiors Hero"
       style={heroStyle}
-      className="relative w-full min-h-screen sm:h-[calc(716*var(--u))] sm:min-h-[100dvh] overflow-hidden select-none bg-[#087837]"
+      className="relative w-full min-h-screen sm:h-[calc(716*var(--u))] sm:min-h-[100dvh] overflow-hidden select-none bg-[#6e3d22]"
     >
       {/* Full-bleed high-resolution architectural background */}
       <Image
-        src="/images/hero-bg.png"
-        alt="Modern curved architectural commercial and residential building against a clear blue sky"
+        src="/images/hero-bg.jpg"
+        alt="Well-kept family home with a garden and pool under a clear blue sky"
         fill
         priority
         quality={100}
         sizes="100vw"
         className="object-cover object-bottom pointer-events-none"
+      />
+
+      {/* Dark overlay for text readability */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-r from-[#231f20]/85 via-[#231f20]/55 to-[#231f20]/35"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-[#231f20]/70 via-transparent to-[#231f20]/40"
       />
 
       {/* Foreground UI container */}
@@ -45,16 +55,16 @@ export default function HeroSection() {
         <div className="relative flex flex-col sm:flex-row sm:items-start sm:justify-between mt-10 sm:mt-[calc(50*var(--u))]">
           {/* Left Column: Headline & Primary CTA */}
           <div className="sm:max-w-[calc(460*var(--u))] animate-hero-fade-up">
-            <h1 className="text-[48px] leading-[1.06] sm:text-[calc(69*var(--u))] font-light sm:leading-[calc(73*var(--u))] tracking-[-0.012em] text-white">
-              JS Home &amp;
+            <h1 className="text-[48px] leading-[1.06] sm:text-[calc(69*var(--u))] font-light sm:leading-[calc(73*var(--u))] tracking-[-0.012em] text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
+              JS
               <br />
-              Office Care
+              Interiors
             </h1>
 
             <div className="mt-5 sm:mt-[calc(21*var(--u))]">
               <a
                 href="/contact"
-                className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(26*var(--u))] sm:px-[calc(17*var(--u))] rounded-full bg-gradient-to-r from-[#087837] to-[#0c9b49] text-white text-xs sm:text-[calc(10*var(--u))] font-medium leading-none tracking-[-0.005em] shadow-[0_2px_8px_rgba(0,0,0,0.16)] transition-all duration-200 hover:brightness-110 hover:scale-[1.02] active:scale-[0.98]"
+                className="inline-flex items-center justify-center h-9 px-5 sm:h-[calc(26*var(--u))] sm:px-[calc(17*var(--u))] rounded-full bg-gradient-to-r from-[#6e3d22] to-[#c49e55] text-white text-xs sm:text-[calc(10*var(--u))] font-medium leading-none tracking-[-0.005em] shadow-[0_2px_8px_rgba(0,0,0,0.16)] transition-all duration-200 hover:brightness-110 hover:scale-[1.02] active:scale-[0.98]"
               >
                 Book a Site Visit
               </a>
@@ -66,8 +76,8 @@ export default function HeroSection() {
             className="mt-8 sm:mt-[calc(18*var(--u))] sm:mr-[calc(9*var(--u))] max-w-[280px] sm:max-w-none sm:w-[calc(225*var(--u))] animate-hero-fade-up"
             style={{ animationDelay: "80ms" }}
           >
-            <p className="text-[14px] leading-[1.4] sm:text-[calc(13*var(--u))] font-light sm:leading-[calc(17.5*var(--u))] tracking-[-0.015em] text-white/92">
-              Owned by JS Engineers, delivering
+            <p className="text-[14px] leading-[1.4] sm:text-[calc(13*var(--u))] font-light sm:leading-[calc(17.5*var(--u))] tracking-[-0.015em] text-white drop-shadow-[0_1px_8px_rgba(0,0,0,0.4)]">
+              Delivering
               <br />
               trusted HVAC, MEP, and complete
               <br />
@@ -86,8 +96,8 @@ export default function HeroSection() {
                     }
                     className={`inline-flex items-center justify-center h-7 px-3 sm:h-[calc(22*var(--u))] sm:px-[calc(10.5*var(--u))] rounded-full text-[11px] sm:text-[calc(9.5*var(--u))] font-light leading-none tracking-[0.005em] border transition-all duration-200 backdrop-blur-[2px] cursor-pointer ${
                       isSelected
-                        ? "border-[#0c9b49] bg-[#087837]/65 text-white"
-                        : "border-white/25 bg-white/[0.03] text-white/85 hover:border-[#0c9b49]/80 hover:bg-[#087837]/35 hover:text-white"
+                        ? "border-[#c49e55] bg-[#6e3d22]/65 text-white"
+                        : "border-white/25 bg-white/[0.03] text-white/85 hover:border-[#c49e55]/80 hover:bg-[#6e3d22]/35 hover:text-white"
                     }`}
                   >
                     {tag}

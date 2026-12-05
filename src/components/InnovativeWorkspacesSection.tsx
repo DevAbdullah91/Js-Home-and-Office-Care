@@ -19,23 +19,23 @@ const WORKSPACE_CARDS: WorkspaceCard[] = [
     title: "Corporate Office & Facility Care",
     subtitle:
       "End-to-end HVAC, electrical, and smart workplace upkeep engineered for zero downtime.",
-    image: "/images/workspace-card-1.png",
-    alt: "Open-plan modern corporate office maintained with integrated HVAC and lighting systems",
+    image: "/images/workspace-card-1.jpg",
+    alt: "Open-plan office maintained with integrated HVAC and lighting",
     wide: true,
   },
   {
     id: "workspace-2",
     title: "Residential & Villa MEP Care",
     multilineTitle: ["Residential &", "Villa Care"],
-    image: "/images/workspace-card-2.png",
-    alt: "Modern interior environment featuring precision climate control and LED illumination",
+    image: "/images/workspace-card-2.jpg",
+    alt: "Home kitchen and dining area with climate control and good lighting",
   },
   {
     id: "workspace-3",
     title: "Preventive Maintenance Plans",
     multilineTitle: ["Preventive", "Maintenance"],
-    image: "/images/workspace-card-3.png",
-    alt: "Clean climate-controlled workspace backed by JS Engineers preventive servicing",
+    image: "/images/workspace-card-3.jpg",
+    alt: "Cozy living room backed by JS Interiors preventive servicing",
   },
 ];
 
@@ -46,7 +46,7 @@ function ArrowUpRightIcon() {
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
-      className="w-3.5 h-3.5 sm:w-[calc(11*var(--u))] sm:h-[calc(11*var(--u))] text-[#087837] group-hover:text-white transition-all duration-200 group-hover:translate-x-[1px] group-hover:-translate-y-[1px]"
+      className="w-3.5 h-3.5 sm:w-[calc(11*var(--u))] sm:h-[calc(11*var(--u))] text-[#6e3d22] group-hover:text-white transition-all duration-200 group-hover:translate-x-[1px] group-hover:-translate-y-[1px]"
     >
       <path
         d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25"
@@ -71,7 +71,7 @@ export default function InnovativeWorkspacesSection() {
       id="about"
       aria-label="Innovative Workspaces"
       style={sectionStyle}
-      className="relative w-full bg-white text-[#231f20] select-none"
+      className="relative w-full bg-[#fef8f1] text-[#231f20] select-none"
     >
       <div className="mx-auto w-full px-5 pt-12 pb-10 sm:px-[calc(24*var(--u))] sm:pt-[calc(58*var(--u))] sm:pb-[calc(30*var(--u))]">
         {/* Top Row: Heading + Supporting Copy */}
@@ -101,7 +101,7 @@ export default function InnovativeWorkspacesSection() {
                   setActiveCard((prev) => (prev === card.id ? null : card.id))
                 }
                 className={`group relative h-[320px] sm:h-[calc(328*var(--u))] overflow-hidden rounded-xl sm:rounded-[calc(12*var(--u))] cursor-pointer transition-transform duration-300 hover:-translate-y-1 ${
-                  isSelected ? "ring-2 ring-[#0c9b49]" : ""
+                  isSelected ? "ring-2 ring-[#c49e55]" : ""
                 }`}
               >
                 <Image
@@ -127,7 +127,7 @@ export default function InnovativeWorkspacesSection() {
                 <button
                   type="button"
                   aria-label={`View ${card.title}`}
-                  className="absolute top-3.5 right-3.5 sm:top-[calc(14*var(--u))] sm:right-[calc(14*var(--u))] z-10 inline-flex items-center justify-center w-9 h-9 sm:w-[calc(32*var(--u))] sm:h-[calc(32*var(--u))] rounded-full bg-white shadow-sm transition-all duration-200 group-hover:scale-105 group-hover:bg-gradient-to-r group-hover:from-[#087837] group-hover:to-[#0c9b49] cursor-pointer"
+                  className="absolute top-3.5 right-3.5 sm:top-[calc(14*var(--u))] sm:right-[calc(14*var(--u))] z-10 inline-flex items-center justify-center w-9 h-9 sm:w-[calc(32*var(--u))] sm:h-[calc(32*var(--u))] rounded-full bg-white shadow-sm transition-all duration-200 group-hover:scale-105 group-hover:bg-gradient-to-r group-hover:from-[#6e3d22] group-hover:to-[#c49e55] cursor-pointer"
                 >
                   <ArrowUpRightIcon />
                 </button>

@@ -10,9 +10,9 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "JS Home & Office Care — By JS Engineers",
+  title: "JS Interiors",
   description:
-    "JS Home & Office Care by JS Engineers delivers trusted HVAC, firefighting, plumbing, building automation, and full-service residential and corporate facility care across Pakistan.",
+    "JS Interiors delivers trusted HVAC, firefighting, plumbing, building automation, and full-service residential and corporate facility care across Pakistan.",
 };
 
 export default function RootLayout({
@@ -23,7 +23,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${montserrat.variable} h-full antialiased`}>
       <body
-        className={`${montserrat.className} min-h-full bg-[#231f20] text-[#231f20] selection:bg-[#0c9b49]/25 selection:text-[#231f20]`}
+        className={`${montserrat.className} min-h-full bg-[#231f20] text-[#231f20] selection:bg-[#c49e55]/25 selection:text-[#231f20]`}
       >
         {children}
       </body>
